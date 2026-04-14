@@ -19,27 +19,25 @@
         <order/>
         <published_ref/>
         <script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
-   if (isLoading || newValue == '') {
+   if (isLoading || newValue === '') {
       return;
    }
 
    var start = g_form.getValue('start_date_time');
    var end = g_form.getValue('end_date_time');
 
-   if (!start) {
+   if (!start || !end) {
       return;
    }
-if (isLoading || newValue == '') {
-   return;
-}
 
    if (end < start) {
       g_form.showFieldMsg(
-         'End date/time should not be before the Start date/time',
+         'end_date_time',
+         'End date/time cannot be before the Start date/time',
          'error'
       );
 
-      g_form.clearValue('end_date not valid');
+      g_form.clearValue('end_date_time');
    }
 }]]></script>
         <sys_class_name>catalog_script_client</sys_class_name>
@@ -48,7 +46,7 @@ if (isLoading || newValue == '') {
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>c01715e8c33bba9030ad10477d0131eb</sys_id>
-        <sys_mod_count>6</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_name>End Date error meesage </sys_name>
         <sys_overrides/>
         <sys_package display_value="Workspace Reservation Management" source="x_1831972_worksp_0">6d95df9bc35bb21030ad10477d013112</sys_package>
@@ -56,7 +54,7 @@ if (isLoading || newValue == '') {
         <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
         <sys_update_name>catalog_script_client_c01715e8c33bba9030ad10477d0131eb</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-03-22 18:57:44</sys_updated_on>
+        <sys_updated_on>2026-04-02 23:40:29</sys_updated_on>
         <table/>
         <type>onChange</type>
         <ui_type>10</ui_type>
