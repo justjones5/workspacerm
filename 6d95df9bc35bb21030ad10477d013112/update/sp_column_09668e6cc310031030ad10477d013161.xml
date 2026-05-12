@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_column">
+    <sp_column action="INSERT_OR_UPDATE">
+        <class_name/>
+        <order>1</order>
+        <semantic_tag/>
+        <size/>
+        <size_lg/>
+        <size_sm>4</size_sm>
+        <size_xs/>
+        <sp_row display_value="1">c9668e6cc310031030ad10477d01315d</sp_row>
+        <sys_class_name>sp_column</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-13 22:32:07</sys_created_on>
+        <sys_id>09668e6cc310031030ad10477d013161</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>1</sys_name>
+        <sys_package display_value="Workspace Reservation Management" source="x_1831972_worksp_0">6d95df9bc35bb21030ad10477d013112</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_update_name>sp_column_09668e6cc310031030ad10477d013161</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-13 22:32:07</sys_updated_on>
+    </sp_column>
+</record_update>

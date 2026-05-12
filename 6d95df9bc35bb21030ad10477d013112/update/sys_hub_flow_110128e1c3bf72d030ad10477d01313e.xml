@@ -1,0 +1,1395 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=1928243000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>workspace_reservation</internal_name>
+        <label_cache>[{"name":"cee86955-9464-4448-93b0-96206c3c3517.select_workspace","label":"1 - Get Catalog Variables➛select_workspace","reference":"x_1831972_worksp_0_workspace_options","reference_display":"Workspace Options","type":"reference","base_type":"reference","usedInstances":{"73dd27dc-74f2-49de-9de3-202a6eb442ae":["workspace"],"9832d18e-43b1-47be-99a9-c69ceffb43fc":["workspace"],"b1f9bafa-c9f0-4cd9-a1cf-3e4cf5923074":[null],"381e5d0f-ef98-41b0-bceb-ffb3431fbe19":["workspace"]},"attributes":{"catalogType":"8","catalogTypeLabel":"Reference"}},{"name":"Service Catalog_1.request_item.number","label":"Trigger - Service Catalog➛Requested Item Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"sc_req_item","column_name":"number","choices":[{"order":0.0}],"usedInstances":{"3110d650-9734-47be-acd3-517dca506be2":["request_number_1"]}},{"name":"Service Catalog_1.request_item.request","label":"Trigger - Service Catalog➛Requested Item Record➛Request","reference":"sc_request","reference_display":"Request","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"request","usedInstances":{"3110d650-9734-47be-acd3-517dca506be2":["request_number_1"]}},{"name":"cee86955-9464-4448-93b0-96206c3c3517.end_date_time","label":"1 - Get Catalog Variables➛end_date_time","reference":"","reference_display":"end_date_time","type":"glide_date_time","base_type":"glide_date_time","usedInstances":{"3110d650-9734-47be-acd3-517dca506be2":["end_date_time"]},"attributes":{"catalogType":"10","catalogTypeLabel":"Date/Time"}},{"name":"cee86955-9464-4448-93b0-96206c3c3517.select_workspace.workspace_name","label":"1 - Get Catalog Variables➛select_workspace➛Workspace Name","reference":"","reference_display":"Workspace Name","type":"string","base_type":"string","parent_table_name":"x_1831972_worksp_0_workspace_options","column_name":"workspace_name","usedInstances":{"3110d650-9734-47be-acd3-517dca506be2":["values"],"b1f9bafa-c9f0-4cd9-a1cf-3e4cf5923074":[null]}},{"name":"01f4415d-dc57-44e2-a4f4-ef2bb9001a96.approval_state","label":"2 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"c4625fcc-97cd-46d9-a112-f68842e8f409":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"cee86955-9464-4448-93b0-96206c3c3517.reserved_for","label":"1 - Get Catalog Variables➛reserved_for","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"381e5d0f-ef98-41b0-bceb-ffb3431fbe19":["reserved_for"]},"attributes":{"catalogType":"8","catalogTypeLabel":"Reference"}},{"name":"cee86955-9464-4448-93b0-96206c3c3517.additional_comments","label":"1 - Get Catalog Variables➛additional_comments","reference":"","reference_display":"additional_comments","type":"multi_small","base_type":"multi_small","usedInstances":{"3110d650-9734-47be-acd3-517dca506be2":["comments"]},"attributes":{"catalogType":"2","catalogTypeLabel":"Multi Line Text"}},{"name":"cee86955-9464-4448-93b0-96206c3c3517.purpose_of_visit","label":"1 - Get Catalog Variables➛purpose_of_visit","reference":"","reference_display":"purpose_of_visit","type":"multi_small","base_type":"multi_small","usedInstances":{"3110d650-9734-47be-acd3-517dca506be2":["description"]},"attributes":{"catalogType":"2","catalogTypeLabel":"Multi Line Text"}},{"name":"Service Catalog_1.request_item.requested_for.email","label":"Trigger - Service Catalog➛Requested Item Record➛Requested for➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"b1f9bafa-c9f0-4cd9-a1cf-3e4cf5923074":["ah_to"]}},{"name":"Service Catalog_1.request_item.request.number","label":"Trigger - Service Catalog➛Requested Item Record➛Request➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"sc_request","column_name":"number","choices":[{"order":0.0}],"usedInstances":{"3110d650-9734-47be-acd3-517dca506be2":["number"]}},{"name":"Service Catalog_1.run_start_date_time","label":"Trigger - Service Catalog➛Run Start Date/Time","type":"glide_date_time","base_type":"glide_date_time","choices":[{"order":0.0}],"usedInstances":{"73dd27dc-74f2-49de-9de3-202a6eb442ae":["start_date_time"]},"attributes":{"test_input_hidden":"true"}},{"name":"Service Catalog_1.request_item","label":"Trigger - Service Catalog➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","usedInstances":{"cee86955-9464-4448-93b0-96206c3c3517":["requested_item"],"3110d650-9734-47be-acd3-517dca506be2":["request_number_1","number"],"01f4415d-dc57-44e2-a4f4-ef2bb9001a96":["record"],"25da9d26-6140-47d5-8cdd-1f9a899ab971":["opened_by"],"31729a96-14ea-47ba-af71-9da4c14af292":["record"],"040c2524-34f3-4618-8969-cf78fdddb1f9":["request","record"],"b1f9bafa-c9f0-4cd9-a1cf-3e4cf5923074":["record"]},"attributes":{"default_search_field":"number"}},{"name":"{{static.574bfd24c37fba9030ad10477d013175}}","label":"Workspace Agents Group","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"01f4415d-dc57-44e2-a4f4-ef2bb9001a96":["approval_conditions"]}},{"name":"Service Catalog_1.request_item.requested_for","label":"Trigger - Service Catalog➛Requested Item Record➛Requested for","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"requested_for","usedInstances":{"3110d650-9734-47be-acd3-517dca506be2":["reserved_for"],"73dd27dc-74f2-49de-9de3-202a6eb442ae":["reserved_for"],"9832d18e-43b1-47be-99a9-c69ceffb43fc":["reserved_for"],"b1f9bafa-c9f0-4cd9-a1cf-3e4cf5923074":[null]}},{"name":"cee86955-9464-4448-93b0-96206c3c3517.start_date_time","label":"1 - Get Catalog Variables➛start_date_time","reference":"","reference_display":"start_date_time","type":"glide_date_time","base_type":"glide_date_time","usedInstances":{"3110d650-9734-47be-acd3-517dca506be2":["start_date_time"],"73dd27dc-74f2-49de-9de3-202a6eb442ae":["start_date_time"],"b1f9bafa-c9f0-4cd9-a1cf-3e4cf5923074":[null],"381e5d0f-ef98-41b0-bceb-ffb3431fbe19":["start_date_time"]},"attributes":{"catalogType":"10","catalogTypeLabel":"Date/Time"}},{"name":"Service Catalog_1.table_name","label":"Trigger - Service Catalog➛Table Name","type":"table_name","base_type":"table_name","usedInstances":{},"attributes":{"test_input_hidden":"true"}},{"name":"Service Catalog_1.request_item.opened_by","label":"Trigger - Service Catalog➛Requested Item Record➛Opened by","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"opened_by","choices":[{"order":0.0}],"usedInstances":{"25da9d26-6140-47d5-8cdd-1f9a899ab971":["opened_by"]}},{"name":"cee86955-9464-4448-93b0-96206c3c3517.location","label":"1 - Get Catalog Variables➛location","reference":"cmn_location","reference_display":"Location","type":"reference","base_type":"reference","usedInstances":{"3110d650-9734-47be-acd3-517dca506be2":["location"]},"attributes":{"catalogType":"8","catalogTypeLabel":"Reference"}},{"name":"040c2524-34f3-4618-8969-cf78fdddb1f9.record.request","label":"6 - Update Record➛Requested Item Record➛Request","reference":"sc_request","reference_display":"Request","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"request","choices":[{"order":0.0}],"usedInstances":{}},{"name":"cee86955-9464-4448-93b0-96206c3c3517.reserved_for.name","label":"1 - Get Catalog Variables➛reserved_for➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name","usedInstances":{"b1f9bafa-c9f0-4cd9-a1cf-3e4cf5923074":[null]}},{"name":"Service Catalog_1.request_item.requested_for.name","label":"Trigger - Service Catalog➛Requested Item Record➛Requested for➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name","usedInstances":{"b1f9bafa-c9f0-4cd9-a1cf-3e4cf5923074":[null]}},{"name":"3110d650-9734-47be-acd3-517dca506be2.record","label":"4 - Create Record➛Reservation Tracker Record","reference":"x_1831972_worksp_0_reservationtracker","reference_display":"Reservation Tracker","type":"reference","base_type":"reference","usedInstances":{"381e5d0f-ef98-41b0-bceb-ffb3431fbe19":["tracker_record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master_snapshot>1298c5e1c3f3b2d030ad10477d0131d7</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Workspace Reservation</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>2a9809e1c3f3b2d030ad10477d013159</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-22 21:11:46</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>110128e1c3bf72d030ad10477d01313e</sys_id>
+        <sys_mod_count>160</sys_mod_count>
+        <sys_name>Workspace Reservation</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Workspace Reservation Management" source="x_1831972_worksp_0">6d95df9bc35bb21030ad10477d013112</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_update_name>sys_hub_flow_110128e1c3bf72d030ad10477d01313e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-14 04:49:13</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>d1bc97a0c314031030ad10477d013120</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=110128e1c3bf72d030ad10477d01313e"/>
+    <sys_variable_value action="delete_multiple" query="document_key=110128e1c3bf72d030ad10477d01313e"/>
+    <sys_flow_catalog_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <catalog_item/>
+        <name/>
+        <published_version/>
+        <run_flow_in/>
+        <sys_class_name>sys_flow_catalog_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 00:04:42</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>2a9809e1c3f3b2d030ad10477d013159</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-23 00:18:11</sys_updated_on>
+        <trigger_definition/>
+    </sys_flow_catalog_trigger>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=110128e1c3bf72d030ad10477d01313e"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=110128e1c3bf72d030ad10477d01313e"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=110128e1c3bf72d030ad10477d01313e^sys_idNOT IN550128e1c3bf72d030ad10477d013142"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>110128e1c3bf72d030ad10477d01313e</id>
+        <name>Workspace Reservation</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-22 21:11:46</sys_created_on>
+        <sys_id>550128e1c3bf72d030ad10477d013142</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-22 21:11:46</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=550128e1c3bf72d030ad10477d013142"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=110128e1c3bf72d030ad10477d01313e^sys_idNOT IN1a212ce1c3bf72d030ad10477d0131ee,d6216ce1c3bf72d030ad10477d013158"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Workspace Reservation">110128e1c3bf72d030ad10477d01313e</model>
+        <model_id>110128e1c3bf72d030ad10477d01313e</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_110128e1c3bf72d030ad10477d01313e</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-22 21:12:22</sys_created_on>
+        <sys_id>1a212ce1c3bf72d030ad10477d0131ee</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-22 23:12:35</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=1a212ce1c3bf72d030ad10477d0131ee"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Workspace Reservation">110128e1c3bf72d030ad10477d01313e</model>
+        <model_id>110128e1c3bf72d030ad10477d01313e</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_110128e1c3bf72d030ad10477d01313e</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-22 21:12:22</sys_created_on>
+        <sys_id>d6216ce1c3bf72d030ad10477d013158</sys_id>
+        <sys_mod_count>85</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-14 04:49:09</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=d6216ce1c3bf72d030ad10477d013158"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=110128e1c3bf72d030ad10477d01313e"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=110128e1c3bf72d030ad10477d01313e"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=110128e1c3bf72d030ad10477d01313e^sys_idNOT IN0a2168e1c3bf72d030ad10477d0131c8"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment>submission of workspace reservation</comment>
+        <display_text/>
+        <flow display_value="Workspace Reservation">110128e1c3bf72d030ad10477d01313e</flow>
+        <generation_source/>
+        <name>Service Catalog</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-22 21:12:21</sys_created_on>
+        <sys_id>0a2168e1c3bf72d030ad10477d0131c8</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-22 23:13:52</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/61TTW/bMAz9K4FOG5CDk6zNktswoECAbgWarpdiMGSJcoTJkifJbr2g/32kPxK3M4YB3ckyRfI9Pj49HJnhGRi2ZbeVnV0Z9zjbWTZn2kbwlpu7pgS8FAenBWC8O1zrENn24cjUPTcVJSjnIfeushKT1PWop6KeGr8vMnYFz6mOznswICJItlXcBMDItzD++6JD0DbvA8/zEWzGxY+/w54zZu8kKF6Z+P6NBL7PWcGt5NH55pzkXXEHRWl4hFPQeQmebRdJMmc1Ud43YSc7VMsLwveVTYlrqkn2up8Lj1IHbNbcnyPioI30YFF5pFByjx0i9T++utIEcZlsErFebtbrZbJaJYm6yJRQQqw/LpLLxcUGG06vfpJYfOWD8WTwFMHKkWB/quOByxtrzoEDGqybquBPQf/C5h8SylOAY4h+4tNv2qsxCEEsQutA8+87r6dM0w+SkK2mer2wbT3l9kEK8kWP9vn/E1y8meCSCHbS3ZRROzQLW9FqeWaoJjShW7gHgSVp9DrPsRCLnKkK+3XKFz37kUurgNuCkhxBKx6ex/7gHm+HdV5p21LqL40T3Jz+eETkrIqk35FxWXOsIEdHjxjPrSvSnxVVtO9kwErbiSghCK/L+ElEXcPp0f4Gx53JPOsEAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=110128e1c3bf72d030ad10477d01313e^sys_idNOT IN32de1e65c3bfb2d030ad10477d0131bc,3ade5e65c3bfb2d030ad10477d013123,5b6168e1c3bf72d030ad10477d013186,67acbc69c373b2d030ad10477d0131a6,d5d2a8edc37f72d030ad10477d0131b9,d82dbca9c373b2d030ad10477d01315f,de349fecc390031030ad10477d013109,f2de1e65c3bfb2d030ad10477d0131bd"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value=" Discord Rejection Notification ">89be8ae1c33fb2d030ad10477d013124</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>89be8ae1c33fb2d030ad10477d013124</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Workspace Reservation">110128e1c3bf72d030ad10477d01313e</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>f5308f2c-618c-44d7-b565-538f5ffa964e</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 06:21:32</sys_created_on>
+        <sys_id>32de1e65c3bfb2d030ad10477d0131bc</sys_id>
+        <sys_mod_count>20</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-14 04:57:49</sys_updated_on>
+        <ui_id>9832d18e-43b1-47be-99a9-c69ceffb43fc</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9WTW28TMRCF/0rl591ob8nu5g21qoQEVKIUHqrKGtuziYX3UtubNkT573gvSValQJEKEo8+HttnvvG53REpyJLkgmEGGPI4LlgkgjgAEQZJmoogjMOIEY9UUKKr1GhQb1DQotZO3YBqO3m3u3ay5Hh2DhZUvaLhTON9i8ZSabE8LIaD+707KqRpFGw/jzc4ha+lEhorsry980gD2j1pUZPl7snWSz0rYKgmps8G08+3YrfNoBboHuI4Su/GOz5O9FqLzlboEXy0WAl0fgpQBj1SQiXA1np7VDSCuKrUSVjLyg4Nl/Bo5Df3ahx5k4eXxGwNbZ07MpHpCMxt3wxbxYVjfW11y22rjwxrNwUzcBJYQKvs+VQbCq4aK+tqOGKBqSeP8lq1ZfVh4ESOF01m5QqpwKZrvutmbK24XtcPR1KXsuo5jZuq5qAmpQiary8lqm6a/Uw8AtZqyVrbud2RVn76cSiD+NxYUGHp3NASmkZWK9roeiN7B66hcrZSbjErVP3gnBu5qmbAOwozNzCYXTr9opc/g5Ydkvfump5GK28q6b7v284oy2NkDHI/SsPMT5DlfpYWkZ9n83mapizPA0H2XkfzXIExJ4iuCXrfdggGpCM8OsyhO8K1bOwbZ2qDI6e9d0jo/Fe/PU5O3/qh1l9NAz2RUzw5YrbI53M/TxaJnyRJ5ucxC/x8EQULHvN4HqYz4whyS483vE5Of+/8kNOp9We6+fOERn8toY80zOIwT6ORFg1O2Gjdp8v8JL1fDnVnV8e6V47yC939+5ifXPw3gRciYDzFxM+yFP2kwMiHIAQ/58CjVKQLxuJXDPzdd66wyc+UBwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=32de1e65c3bfb2d030ad10477d0131bc"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Workspace Reservation">110128e1c3bf72d030ad10477d01313e</flow>
+        <generation_source/>
+        <order>10</order>
+        <parent_ui_id>f5308f2c-618c-44d7-b565-538f5ffa964e</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 06:21:32</sys_created_on>
+        <sys_id>3ade5e65c3bfb2d030ad10477d013123</sys_id>
+        <sys_mod_count>23</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-14 04:57:50</sys_updated_on>
+        <ui_id>b1f9bafa-c9f0-4cd9-a1cf-3e4cf5923074</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1b227jNhD9FULPlle+X/apTbBtgG232Bgtim4hUBQVs6FFlaSSdYMAfe8nFCj6Lf2UfkmHuliy7DjSJtl1unpKeBvODOfMIWnqpxuL+dbcGs2mztgLhnjiDPoDx5n2ZzNvMAuc6WTm9HxsdawQryj0xEtXCyheYR6b8s3NOZVXjFB0gjXm4sLtdSX9NaZKu0zTVV6gvhsI2aUrzPjtLQIJPlMRx+vvHyyILBn3JQ2t+U8/d6wIS9BUU2nNbypNdU3l2KMcui7Ert16HZmi0pKFF1n5ddb/PK8U0jfzDzoWfa9p6FOYOMBc0Y61wqGPtZBra65lDBWSYv9NyNelHu8V+w0mmTqOY9oDChYQM6tVKrqZ/9Lq4BScBvPHRMcy60qWAtypUtt9GuCY65NyXdrhTaSZCNMhGns8Hy14vAq/Ta23NgLy5YKaWIESNDL2hXqjfnC+FNdvcy1fsTBxRdbIBcF8U8IaHObF2uhzY1FOVyDIXeEoAje6kRRXLBkMuqy6FxwK3YCLa5hUsYuwi4lRvAvuxN1XUH+aVH+PJTNWfANiYLBRnLMVSwLCMi63bjuWWqsTjpUqzAO/ur/GRrnU2MwsN/WMGUIki/QXMOcVzSy47WTwccZjzxt7o8mgiKkZCfyJF4zxhAyKMLrGoMgKy0s3CeASkHq7kEi0bRrfNXTJ4/ssJDz2KfohV+qQnlnge0JwisNK5C9A0xevjE+K6O8fjv6sZif8l8wEk5VGJdICwTryNcJoo5Kp1EuKEs3gP6wRU0jBanXRQiCWWVUa0UFrEaNVrDR009CisbyAfyQloGzXKoFueLyQy8Ihqz3dGyvPApOPD8Cefyip0/FWHvcIKeFuF3aNIVdj9hxyX56c7NGlCamMPgxWLas8O1YZHgwr4heBlOaxBruy29tHCPsa+m12Umm+fZvrWdU7A4AvSJysFvMrKDjNWtDZaQEF50EM84VSgjCgCFVik2uml8APe4hh0N9GDdAMS0J0P3rOiuYjQFG61WwAouCcYkmWrxjlZqkJFyAwFAZUVYQR2A9ItxLbGR0dC38kvnOTqLsHdPhgUAf97ewt/HUJde9ixxmQCBntbc3C9YpQKYT2wLeXSaP/znqXdqNfU84FSoeoCIeIGHvyXkaECwA0FkSM83cWUnrN6aY9DbQ57HY4C+lLaCciBCzA+Ygl1uY9E/OgOVHKiEq0zVtvbgLf1RKHCg5Vq3kwmHqDAe7bBAdje9gPhrY3dqa2P8CjPh4Ngj52bm9zEw4rD1MhhAmhkVbFFG4Qh8kaK9AJFDVB+D4f6HxkM7KVgqzI/FyUAet3IP/Mr2Nmooqd6Zz8xbAc8r6hZpSq0wmUe683isLeW7PILpRNTqVJ5UJE1W6ZVnnfhWQXF1QiG1W4IQnC/vhCv4QEnZ2x0RmwRJav97aDn0v1Boa1zFGw89Z5zzs1SkW8MDJqyMRSiuv6i5VwEkSGpLrpoK2Z/v3rzzv0LFV0u90j06iZbyGJ5tKTNf5Q8cAWGo5zReTuJgQ3wAT71K0DXpMnyrreKQ2FopR7zFGSUeiPDKGkLsxFvAHCQJuuKJeDIkYuIUZNvN8Zr+D4vcjZqgcJUK6DlDSn2ylN2QxwvGfEfjoIRUIGWTz8/kftBUsXqNmilio6WU2UtYeNuPBHEUt0LeQlCASvSqrAvzhxf7ZrRUuskEepqbhi9Br8CRu9DopDcKuOQ9jG8XUHTvwKXKDNnQHsNKjffZBapxSyOVfzLIRlWmujH3JN58fG3/3BdEIx9gEs45499HxsT32H2P1xfzTsDzyHToJnwN91zfis+LsHeecrOETlrJ1vilWJhxVsuIl2CygVTZug/UCyvnP6lqyPkKwrq/0RaLsOZj8Nbd8ZubAEVcBAVTOgPEOurtIZZEw6TxNF6Kno5ZFx2iggHiYTbHsUtoLDWeDZeIqp7eDJZERnzmjW854Bp9U1o+W0KqcZFnJBCnU1a5nrcXmi6tyPQBR1gHCERNEsCp8tLewcldLiWZD8hLrEVxQOXmuUHMpMxuygiFOsKDL3+8z8YBuTZXqNbm7VCzJdULx62HFsscThpVGjImb3p4wt1R/7ovVxeOZo0njTbNpe2j2n/N5e2rWXdo0v7dLiR7+US4vVSzf0Iq1/omu3zzybfwZ74/9RNm9vddpbnftudYp8mdzr/PN3myvbXNneIxxNamrvEZ7uHiEtHrgnaPbAscZbsM273vQl2M7TsOxh41KveOVF49eLb14XTxknD3zVOx6NBuP2We+Dn/VG137flyKKMtue6Glv7/BHSMMilEovF4uHhoq4cARLXvLuXn5tH2qbP2a/X7XiVa9x0n5Vs8DfqXtdHpvsxQoQ9BqCIH3Vmj3nXUCW2PqsA+lMvdLT9xYhD0YIU24a2ZltyeRPAJHR4Y8qyFa2VbH3C+z4SxApCONt6eIiwwb8Nd2pv4ue2uMafnV4vzU5qs43tuyzr8mnIuP2+8NPDpjHB4Z/MEFTZytwHvtTpxqT53Fc+dKp8YdOw/ZDp08fvk/6odPP/wF1Frqwfz4AAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=3ade5e65c3bfb2d030ad10477d013123"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Get Catalog Variables">330ba3abc31013002841b63b12d3aee8</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment>Getting  variables from catalog item</comment>
+        <compiled_snapshot>330ba3abc31013002841b63b12d3aee8</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Workspace Reservation">110128e1c3bf72d030ad10477d01313e</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-22 21:13:32</sys_created_on>
+        <sys_id>5b6168e1c3bf72d030ad10477d013186</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-14 04:57:49</sys_updated_on>
+        <ui_id>cee86955-9464-4448-93b0-96206c3c3517</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1W227bOBD9FUPPhkFJcWT7rU0RYIHdDRAvug9FQVDkKCZCkQpJOc0G+fcdSpTt2M4NaAq06Fs8F86cmTlH+XKfSJEskqIkJctZyfOUpDkh2ewkLU/zMs1EzqAqknGiWQ0YyZlnylzRNbOSlQocutZMtcE3Yyen1UzgK1mZZ3OSEyZSclIUAh9NT7KF9FBT03hpNNVwO045lCURBc9PjyQU7CBhnpN5Qab58YTyMGGaYix/qsI8PUgAmJYFFnmiwmHCFMeW86cSCD9IyGGWEhEwsCMJudhPwAEL6RrF7j7/nvP7zpmvpBIWdLL48nWcNMzizXuwyeJ+z/Va0ihWgsLQs541o887rHmGUP6uCS6nWrcqW34NPhr/jO8tg2f0cXAZK0KX2TiBbx60AGyvYsrBOKmZFswbe7exWGDiQqutYSW1xzeTEPzNyf+wdJoRQkJoBYiZQ+/e/KTxIHtz9QkhLL1tuW9tDOUrIzli6aYloGKt8me7tj7gopt+n+ID+phtVFvrv/sBJZsHhvtHS+uwCWgC1tB8RFItV+b2cujyXOpuLNGpDGdq84t5b2XZ+tAPiqCjlUIT6O0e8Cagm2TSpWBRUFBjOVqzppH6ijbWrGVXAjuuJ1cKf0wqZW6xNSev9ITxAG+CC2CTc7R/6szDEfyFz2ByWIAAalvtZQ20E1MqNV6mW0s8y0WCow3lpeaqxcgaRyEtVtm0Ct5tw8JodpoAS29tX2kT0ljMsWugDiFx34GMLmdaiwselrHPkQeMuHNnijm3XQ/eBb1pw3D7ZcW10H6zIYVb2fgPOI01xA08jOOnp3yeRemWKdgKHp0HOlAmNLfz+ZlmOSlmouI5FIeEF/NDIf3X2GvXMA6jy24gLODEv29acP7NevAKJIMe/BOhjAZh+AOhuBFydSMRo2XY6ovgo1RsmfpYKC537FEl0udVItzB60Qizx4rhPMUb+NRg47iw5s7pa6HdExHXh7ETykz1RKY5atzCSqcSLfMffF5L1lBUbNQGx/ZTHd3NbAdgeBWQotb46vk6B2EoHqOPsC2XLA9QUHsK8D9/RJZjAsfeEXTSQzuQh8eDjXg7TR/uc+B5su2rCV+VcSOpjyF4e1EJu9GZI63cjM0doytl0P3HV9/EXJyZfBFbXz3P9iP4ajB1VBhTdNE5N+ZXF//B7lGV8riDQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=5b6168e1c3bf72d030ad10477d013186"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Workspace Reservation">110128e1c3bf72d030ad10477d01313e</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>db926de8-24a5-4e39-b86b-ec79b4cbbc3d</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-22 23:12:36</sys_created_on>
+        <sys_id>67acbc69c373b2d030ad10477d0131a6</sys_id>
+        <sys_mod_count>17</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-14 04:57:49</sys_updated_on>
+        <ui_id>040c2524-34f3-4618-8969-cf78fdddb1f9</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTWvjMBD9K0FnE+w4DW1uS0Kg0G0hKbl0i5GlcSKQPyrJabMh/33HkpyYNFtS6GEL65P15sNvRu/hpx0RnIxJOOBhdBONWBzF8SAMB9fDKB3FaTTgMQUAEpCC5oCZGypr0Hi2LwhoQw38qsMw5jHCXOhK0u3yfJStheQKCjJ+eg5IRRU2NaDIeHcSupSVpClITJ0JkFyfoWm2VXM2kCMtA4mj7fA7X/zog72lD5aKN6SiMAwIvBkoOCCfjEoNAclpwakp1ZaMjaoRUED5QyG3h4y1KAy2JU3umxa/kUA0Cu3TZGeAYzJwGYdj4jfn4GxKDV1gf2Zq5VPZuhQMh7IL4pDRWppJF3MJD5URZeFKDE1lW13KOi/u3XrIoUF7UYjUGklA1Uzb8HfDZYt1+TpvSc5EYTfjB5Ulo/JwosYokdamobMjICHHPklOq0oUq6RS5UbYYqSS91cSD/1Mlq/4TS1WRZ+yhncfd0v7M8SnFl5SJZohfmIbLN4HRG/1RFKtj6PgDpOXumHiBvMjJHYLdgWJlUVTzJSozA/81AY88X3gTTCED+UWHdWlgKFEOibY7RagNrj83gTpy3KVRH0FLyhBkwjU3n7/3hqftsMF/Fo7zFuCp4S9HXjJans7gp94Yeojvdtp1whf5YPhfwf8ww5Irz5SGLs5CqrTs/MrYAmK3gr+vdznzg7Ae7cu/jnxX0CtFf+jvfLzVNvfwSl2163t3buAV//Vl6n/+jup34/x7eX/N9E//wG9gtYH/QgAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=67acbc69c373b2d030ad10477d0131a6"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Workspace Reservation">110128e1c3bf72d030ad10477d01313e</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-22 21:19:41</sys_created_on>
+        <sys_id>d5d2a8edc37f72d030ad10477d0131b9</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-14 04:57:49</sys_updated_on>
+        <ui_id>01f4415d-dc57-44e2-a4f4-ef2bb9001a96</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y0W7iOBT9FZRnyjqEhNC3qqirrnZnJNqdl1JFjn1TPDIJEzudYRH/vjexQzLQMjBDpXbUF4TvvbaPj8/BNncrR3Dn3IFB4Pn4MUw84vZdEkIQhmxEKAuDwB94TtdJ6Rywki4WefZIZZQDVVmKCWwUZQa/cqEWki4/NRE2E5LnkDrnd/ddZ0FzHEVD7pyvtlKHwpA0BomlFxZHZ1LjeBagXi7KhNK5SB9s+287zE0dzHJewup3HfimIeWAeBIqFXSdOU051Vm+3ERwaP4xlU1gJlJtFjyn35T4D+dzA1IWJoBLZJaNTTOyTJlwMqaaIpKC6SLfEJcJBsqQwyGhhdSX7Zgp+LjQAhdZddE0lnXvTBbz9INhxNkM0NqYQiEIWJQrLaHbdSQ3s+zrpEZ5JdKKFJuUGaNy06IaqYsLXeJZOYW43WLZRHZ4BglznDGa4z5hJCo3S1SzIOh570Fio5fI7CuiU+Ih7VFWrrCHO0B7VxgfV+FPNBflcv/BYbBzOd2/qfhSwHWpo6AfByMS8jOekPhsEHr+GWVAziBwffB5wHzXc9ZdRy3VpaRKNUThDkVfinKZhjZLUGQ4LruwXCz0BYJ6BMvFumtdRNykD6NRn8QuIR4hoc9I6EHsDYOhR3n4hEgTAZK3TFQnds3UyhxnqgNQ7ZjqysJ6Dq61VNWMqqLvbVX173wwiZNbKyTkLXkLJ/8Va72MY45Xv6HgBxZge8UGrYPkc1bk6R4HRDOhKmU864RWxXGOOABk7Yi/DMptQ2yD/xk/eO9++P39MAz3SY2RRlI5MBRGywir1Q3kj8h75xKRy+whcns54BGndCQ0zNfrE9y4DsBXW2FSA9wGbMXPM1ZUGyP4lvrHNtO5HjfyJ/vlb0RyiPq9/rv2X6X2mb9PW8mokRIvkCSqoa3+qWOwT53zqZNmKUyd7tQpq6JSW1UYKxDhJlHFVqv12kSKnNoB3Faz6c3pUlWVis2AF9JEv4tElfht/BR+O4CT2m/jAjpjQ8ouTfWbpsZpeBE7B8+NLahG+uNWtA8g/2QH0OAtHT+/+tR5uRdMtLnjo8Pwh+IFniiDvfqDltg2tyyWpVyUK1Ate5qXAqgJfAam1UW6/PNutVIaLcZ6/nAQJ7w/YN4wiekI56HcJYPhkBPXc4f+en2/a6UTjHicFQ+gYnP0oYPUj6ixlmz+f7Cd2nZs/rWwSWvFwakOwzd2FXydXjy97WK295rFGm0ZNhujKRbhpa+68O16ZmKug8A71yZ/nAMOQFU74NbC2kJpNV81n3r3VN223j3ukceOEf+TWn9X+qtR+v3/MkcyVUsWAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d5d2a8edc37f72d030ad10477d0131b9"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2de05916c31332002841b63b12d3aee1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Workspace Reservation">110128e1c3bf72d030ad10477d01313e</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>db926de8-24a5-4e39-b86b-ec79b4cbbc3d</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-22 23:14:34</sys_created_on>
+        <sys_id>d82dbca9c373b2d030ad10477d01315f</sys_id>
+        <sys_mod_count>27</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-14 04:57:49</sys_updated_on>
+        <ui_id>3110d650-9734-47be-acd3-517dca506be2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Wy27bMBD8FYNn25As+XkrUqSXvtAG6SFuCIpc2UQoUSUpJ67hf++SkmwnTdG66KVAfDJXs8PZ1Q6pmx2RgizIREA0n8cTnsRJMoqi0SyNs0mSxSORMIgz0iclKwCRG6ZqsLgOfzCw23GA2WQ+Hg/m6SQdpGk6G8yTLBrMJ6MIGXkyjqdDCwq4o/fa3NmKcRge/lHPvN/fGviGzI6WdZGBofGyjqJE3B5wzfovt0N+65hxVDAH1MniTLrHucgGpfhLrkeZyKQ0Z07q8iySLqmpy7UK4lu71l4oWG5kdTZrVZtKW6A6pxtppUN2JoT0PEzRUjuwZ/GdJHNdFFA6G160BbMJ8qkXX7ekH7EzslxRvgZ+R2V5y6yVq9Kn0ZXRddXuvSRC2kqx7ZIsluRL94p7r1Z+g96bACX9ZTOiATSeplkuRilPpnnG5lESMRFH6XQqojiJp+MAt1tLpfhDfFcGCJprc1ZXThP3e7RSW871i6NeHPXiqH/hKL6WShgoyeLma59UzKAhHBiy2D159Ke3n2IZKIReSlDCPnMdum3l1w4K7COOYnM9NvG3bfJV+7B33T7URnhRcZ/Ag8N3BagmZ8pCnxSsxJHWZksWztQYMMDEh1JtD4i1LB2SEo99sPI7bh9PovDz6BywSA4N4rCk7Ytuwvlr5thn5OeuNi2Ur7XkWFJoj4Cc1cpdnMYawIfghSbFsUx12VrVRfm+aQ45EHRHG0ZqdIOAylfr9TfF5Z/X+v5TJ/JSlqEvbaHemeqwYs4ZmdXOy9kRPJTCNBesqvykV0ZvZEhGKcVwpXAxzJW+9w7G0R8y7nUPsbdseInx1yF8zYz0RbxDGkze9/3oXii0y7EU7CH9VnslTWFtCTR0IbQgnLshOZwVr3CrDRyEN0EUvd/3u8+uGKLxLwcP0uOcnfAfP70eaDxL4vl01J7KNKInJ4EzjN9hMT/dL5+OmN7VAXSmZX6vvLPMVZiO5yvpXPM09vY0t/e+edC6JfpXbpn9Tz5py/jvjfILe+y//gAhNHu9iwwAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d82dbca9c373b2d030ad10477d01315f"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value=" Create Send Discord Approval Notification ">1a0ea46dc3ff72d030ad10477d013185</action_type>
+        <action_type_parent display_value=" Create Send Discord Approval Notification ">f47ba8e5c3ff72d030ad10477d013190</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>1a0ea46dc3ff72d030ad10477d013185</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Workspace Reservation">110128e1c3bf72d030ad10477d01313e</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>db926de8-24a5-4e39-b86b-ec79b4cbbc3d</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-14 04:12:10</sys_created_on>
+        <sys_id>de349fecc390031030ad10477d013109</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-14 04:57:49</sys_updated_on>
+        <ui_id>381e5d0f-ef98-41b0-bceb-ffb3431fbe19</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9WW227bMAyGXyXwdZzJZ7t3w4YCA7YVWLvtohgMSqJbYYrtyXIPC/ruo2PXcQ8Z0iENsMtQFPXzpz4r5ytHSefIkT5DCGMpgqJIfMkCBtJjYZJI5gVeKp25U8ISKdNgg+YKZV5UhqJXoNsuvFoJxDTOosjNwjh0wzBM3SzgzM1in8UiEEHkJYvp7rs72i9VU2u4/TaUoYi4VFoaLJ2j8x9zpwZD51o0ztHq0dKuwjVw1JT6ZTh71it/vh97W/fRAukggUPo41hjE6+M7GR5cwdvLJYSSU8BusG5s4RSgq3M7RgxCPKk1JvApSpt3/ASbhr1m04N/Pnk4COnuW3yltQ5k3A+GEbLX/ul4j1YOLWmFbY1o4eVEtj0PkksoNX23TTWJ5zUVlVlv8UC148OFZVul+Xn3idnLDSZFSXmEuuu+a6bobXi9LK6Hp06VuXap2FRVwL0JBXBiMtjhbqb5nomcwesNYq3tlO7clp19nQoffC5saDGJanJl1DXqrzIa1NdqbUCami5uND0Y1Ho6pqUN+qiXIDoXFjQwGBxTPH36/A3MKqz5BOVWbvRqq+l+tXih05owD3p+8xzBfd8N5QQu1xg6kZJ7IdpEhVpFDl3887NdxqaZmMiNZH/ajsLeksH8/J+Dt0WYVRt35KoKxx8upsPmEZ/ve1ZvLnW15X52dSwduSFjDbkoLD5WGEvnO6g/J7T7xPpz3TzckL9VyP0JvdSUp/4g1s529iWV2u6mi30jl3OTsa8PaO8o7rDY75R8d8AnwgW+qIAt4gZkSMDcMELMvrpiTAufIoErwB8Bn/Dhk+AbywYm1NPmFu1/BfsHxbYC/U7yL+n/rQ7fkYA4Oys17+1seELsB7sk4X7G9JVejNUGr4Dwd6+AyF7+B3Ywvj+kT4MrltwfGr4Qyinlh8EytiPE5YkiZsCXemQGHR5mEiXRxhEzOOCx+IVoOT0xkuOQgQZY4H36FazaHN3rQHxE01uUNAdfMBk4HlMxhFBmATEZMLRBUENEIpSQMRijv6i37cXFHcQfY/iWa96Nqre1s3Ln+LwkE9x/9ceuns1SN/C6ZdN4uxszHz91/hZgYd/joWuqGJZdbz/D29xFPkoCl4Q8TF3wywj4gUrXCjSFEQsJU/YHrH/8Qcic3kPJQ8AAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=de349fecc390031030ad10477d013109"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Workspace Reservation">110128e1c3bf72d030ad10477d01313e</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id>f5308f2c-618c-44d7-b565-538f5ffa964e</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 06:21:32</sys_created_on>
+        <sys_id>f2de1e65c3bfb2d030ad10477d0131bd</sys_id>
+        <sys_mod_count>22</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-14 04:57:49</sys_updated_on>
+        <ui_id>31729a96-14ea-47ba-af71-9da4c14af292</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTWvjMBT8K0FnY+w4DW1uS0Kg0G0hKbl0i5Gl50Qgy64kp82G/Pd9tmXHTbslhR62sL69L2neeMZ+2BPByYSMgAfhVThmURhFwyAYXo7CZBwl4ZBHFCAkHlE0A+zUwHLNMd5SWVaJ/X4JeisYDKbUUpmv49DX8FSCsbGwkB0O2MyFKSTdrdwMZthGSK5BkcnDo0cKqvF4C5pM9ielc/FJmoDE1kUL8BSw3RVVzHNWZqAQXJu8cZMzVxlcz7CCQxWcMPAIvFhQHBBISqUBj2RUcWpzvSMTq0tMaKD8Tsld17ERyjaLZvTFiN948yio+lLAzZgjoQtjR1CTTmfI5BJPZrbUHV85cmwaTjiktJR22s81DXeFFblqRixNZDudyzJTtw0jpDug9z5KgyCgqPaskDdrpctN/rxoQc6FqilxK8qcUdlF1FotktJWcPYEJNQcZ7QohFrHhc63oh5GKJm/lhj4qcyf8U4j1sqnrMLtI6vUn2N+VqdXVItqiZ94DA4fPGJ2ZiqpMcdVkMP4qayQNIu5FeKahZqCuFZCNcy0KOwPvGoLDvjBcw4Ihh8qDI6CqoVveg4wllr4VQZBxEdvtX5S/Zzuz0DV6n4uQHLzDkyne7QiwrIQN7BfS//eFQcrV+zU/2XyD8dB/fw3wb9rguTiI7mxq6O6emf2jMBi/PLXX/23Plg0/wTgg+um/jknnAGtdcJ9/crfh9qa4TR3058d3DYFZ4KLL/PA5XdSv1vj28v/b6J//AMrFjbY/QgAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=f2de1e65c3bfb2d030ad10477d0131bd"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=110128e1c3bf72d030ad10477d01313e"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=110128e1c3bf72d030ad10477d01313e^sys_idNOT IN2344e869c3bf72d030ad10477d01310b,c3e4a0e9c3bf72d030ad10477d0131d4"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">2b44e869c3bf72d030ad10477d01310a</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Workspace Reservation">110128e1c3bf72d030ad10477d01313e</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-22 21:26:07</sys_created_on>
+        <sys_id>2344e869c3bf72d030ad10477d01310b</sys_id>
+        <sys_mod_count>64</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-14 04:49:09</sys_updated_on>
+        <ui_id>db926de8-24a5-4e39-b86b-ec79b4cbbc3d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTW/bMAz9K4HOSSB/JU1uxYYCAboVaIpetsKgJToRJkuuJbfNgvz3UbbTFlu6DUOPu0VP5OMj+RTvmW193Xp3Y8+dUxvDll/uxkyZgNHvPSu1fby0GyVWxnkwAtc7t5JsyeIkTfFsthBJUc5jyRMOMuLpfC55lES8YGNmoEKKFNZI5ZU1BD2AbgO23/OoTNMokxMpsvmEuOIJpGU6wTIuigXnESxmU6jrxlJOTrU9Hg5fW84T2aMoiU8qV2vY3b4zrdgqLRscxlFDQ514bNhy/9OV39WYayhQU/W1b5TZULoKA1pAVmYRz0QSz5KY8/gsjYpZUkSxTADTGcUdEz+8mtCJoYUiBLkjvW1k0BLzMcMnj0aS5mUJ2uGYVWAkeNvs2NI3LQENgrwyevccsVXGExsLsU9OfcfAxHmILJEaE9jfPh/zYcg9LLZWCbyqO20d4qHQQ46wuq3M576FsB4sodX+uB5CWkd8WAfRQcagqVxv7eP1seCFMl2Dw6W2AvTzCTyNoWg9urAN1FgRUV7R8mg4edig6pJJSzXdaDpMg4epaPD3FEQQPqUZwfSC8I8dfAuNCl18IhpKpg263IlG1cfeuuLs0E0lv2+Dnr6/oZO8HwYF9GnnVOYBB9GH8fu+o7wDXh7TNd636DzK0cpjNToffDz69X38JvI9LF9yKKOFiE5bHpJTlh9ddsjbXb7h/ugP7h+Qv7J/lv13/2v3B5kFOCXy7ktAdOG/5J/tfxes2pdwvYckCuVIyU3AVsevTbjY0dbDI3mBHm3zLfTwgh1+AGfjXeO3BgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">cbe4a0e9c3bf72d030ad10477d0131d3</block>
+        <comment/>
+        <connected_to>db926de8-24a5-4e39-b86b-ec79b4cbbc3d</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Workspace Reservation">110128e1c3bf72d030ad10477d01313e</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-22 21:28:49</sys_created_on>
+        <sys_id>c3e4a0e9c3bf72d030ad10477d0131d4</sys_id>
+        <sys_mod_count>67</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-14 04:49:09</sys_updated_on>
+        <ui_id>f5308f2c-618c-44d7-b565-538f5ffa964e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=110128e1c3bf72d030ad10477d01313e^sys_idNOT IN09e05229c33fb2d030ad10477d01311f,0a86a26dc38c035030ad10477d0131b7,4e86a26dc38c035030ad10477d0131b7,81e05229c33fb2d030ad10477d01311e,8286a26dc38c035030ad10477d0131b8,b0a11a69c33fb2d030ad10477d0131ad,c1e05229c33fb2d030ad10477d01311f"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>110128e1c3bf72d030ad10477d01313e</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{cee86955-9464-4448-93b0-96206c3c3517.start_date_time}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 05:20:31</sys_created_on>
+        <sys_id>09e05229c33fb2d030ad10477d01311f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-23 05:20:31</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>bfaf4c7a-784b-49d5-aad8-fd24040cc2c6</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>110128e1c3bf72d030ad10477d01313e</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{cee86955-9464-4448-93b0-96206c3c3517.select_workspace.workspace_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-04 17:10:46</sys_created_on>
+        <sys_id>0a86a26dc38c035030ad10477d0131b7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-04 17:10:46</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>2387eaad-d361-4bda-8d0c-2625423b0e7f</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>110128e1c3bf72d030ad10477d01313e</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{cee86955-9464-4448-93b0-96206c3c3517.reserved_for.name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-04 17:10:46</sys_created_on>
+        <sys_id>4e86a26dc38c035030ad10477d0131b7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-04 17:10:46</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>7ede7aa3-949b-49f7-a50f-f039d4eda86a</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>110128e1c3bf72d030ad10477d01313e</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{cee86955-9464-4448-93b0-96206c3c3517.select_workspace}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 05:20:31</sys_created_on>
+        <sys_id>81e05229c33fb2d030ad10477d01311e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-23 05:20:31</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>575ae92e-7b20-402c-8cb4-afcb117f693d</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>110128e1c3bf72d030ad10477d01313e</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Service Catalog_1.request_item.requested_for.name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-04 17:10:46</sys_created_on>
+        <sys_id>8286a26dc38c035030ad10477d0131b8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-04 17:10:46</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>f38b33a2-caf6-42f4-b608-d3a52a53f2a0</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>110128e1c3bf72d030ad10477d01313e</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Service Catalog_1.request_item.requested_for}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 05:23:47</sys_created_on>
+        <sys_id>b0a11a69c33fb2d030ad10477d0131ad</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-23 05:23:47</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>079c3570-f713-4519-9105-c578b2022c70</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>110128e1c3bf72d030ad10477d01313e</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{cee86955-9464-4448-93b0-96206c3c3517.start_date_time}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 05:20:31</sys_created_on>
+        <sys_id>c1e05229c33fb2d030ad10477d01311f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-23 05:20:31</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>5fcbac7a-bef4-49fb-a8ae-0a775e90591b</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=110128e1c3bf72d030ad10477d01313e"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_110128e1c3bf72d030ad10477d01313e</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-22 21:12:22</sys_created_on>
+        <sys_id>12216ce1c3bf72d030ad10477d013166</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Workspace Reservation Management" source="x_1831972_worksp_0">6d95df9bc35bb21030ad10477d013112</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-22 21:12:22</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_110128e1c3bf72d030ad10477d01313e</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-22 21:12:22</sys_created_on>
+        <sys_id>96216ce1c3bf72d030ad10477d01312f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Workspace Reservation Management" source="x_1831972_worksp_0">6d95df9bc35bb21030ad10477d013112</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-22 21:12:22</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_110128e1c3bf72d030ad10477d01313e"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_110128e1c3bf72d030ad10477d01313e"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>workspace_reservation</internal_name>
+        <label_cache>[{"name":"cee86955-9464-4448-93b0-96206c3c3517.select_workspace","label":"1 - Get Catalog Variables➛select_workspace","reference":"x_1831972_worksp_0_workspace_options","reference_display":"Workspace Options","type":"reference","base_type":"reference","usedInstances":{"73dd27dc-74f2-49de-9de3-202a6eb442ae":["workspace"],"9832d18e-43b1-47be-99a9-c69ceffb43fc":["workspace"],"b1f9bafa-c9f0-4cd9-a1cf-3e4cf5923074":[null],"381e5d0f-ef98-41b0-bceb-ffb3431fbe19":["workspace"]},"attributes":{"catalogType":"8","catalogTypeLabel":"Reference"}},{"name":"Service Catalog_1.request_item.number","label":"Trigger - Service Catalog➛Requested Item Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"sc_req_item","column_name":"number","choices":[{"order":0.0}],"usedInstances":{"3110d650-9734-47be-acd3-517dca506be2":["request_number_1"]}},{"name":"Service Catalog_1.request_item.request","label":"Trigger - Service Catalog➛Requested Item Record➛Request","reference":"sc_request","reference_display":"Request","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"request","usedInstances":{"3110d650-9734-47be-acd3-517dca506be2":["request_number_1"]}},{"name":"cee86955-9464-4448-93b0-96206c3c3517.end_date_time","label":"1 - Get Catalog Variables➛end_date_time","reference":"","reference_display":"end_date_time","type":"glide_date_time","base_type":"glide_date_time","usedInstances":{"3110d650-9734-47be-acd3-517dca506be2":["end_date_time"]},"attributes":{"catalogType":"10","catalogTypeLabel":"Date/Time"}},{"name":"cee86955-9464-4448-93b0-96206c3c3517.select_workspace.workspace_name","label":"1 - Get Catalog Variables➛select_workspace➛Workspace Name","reference":"","reference_display":"Workspace Name","type":"string","base_type":"string","parent_table_name":"x_1831972_worksp_0_workspace_options","column_name":"workspace_name","usedInstances":{"3110d650-9734-47be-acd3-517dca506be2":["values"],"b1f9bafa-c9f0-4cd9-a1cf-3e4cf5923074":[null]}},{"name":"01f4415d-dc57-44e2-a4f4-ef2bb9001a96.approval_state","label":"2 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"c4625fcc-97cd-46d9-a112-f68842e8f409":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"cee86955-9464-4448-93b0-96206c3c3517.reserved_for","label":"1 - Get Catalog Variables➛reserved_for","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"381e5d0f-ef98-41b0-bceb-ffb3431fbe19":["reserved_for"]},"attributes":{"catalogType":"8","catalogTypeLabel":"Reference"}},{"name":"cee86955-9464-4448-93b0-96206c3c3517.additional_comments","label":"1 - Get Catalog Variables➛additional_comments","reference":"","reference_display":"additional_comments","type":"multi_small","base_type":"multi_small","usedInstances":{"3110d650-9734-47be-acd3-517dca506be2":["comments"]},"attributes":{"catalogType":"2","catalogTypeLabel":"Multi Line Text"}},{"name":"cee86955-9464-4448-93b0-96206c3c3517.purpose_of_visit","label":"1 - Get Catalog Variables➛purpose_of_visit","reference":"","reference_display":"purpose_of_visit","type":"multi_small","base_type":"multi_small","usedInstances":{"3110d650-9734-47be-acd3-517dca506be2":["description"]},"attributes":{"catalogType":"2","catalogTypeLabel":"Multi Line Text"}},{"name":"Service Catalog_1.request_item.requested_for.email","label":"Trigger - Service Catalog➛Requested Item Record➛Requested for➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"b1f9bafa-c9f0-4cd9-a1cf-3e4cf5923074":["ah_to"]}},{"name":"Service Catalog_1.request_item.request.number","label":"Trigger - Service Catalog➛Requested Item Record➛Request➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"sc_request","column_name":"number","choices":[{"order":0.0}],"usedInstances":{"3110d650-9734-47be-acd3-517dca506be2":["number"]}},{"name":"Service Catalog_1.run_start_date_time","label":"Trigger - Service Catalog➛Run Start Date/Time","type":"glide_date_time","base_type":"glide_date_time","choices":[{"order":0.0}],"usedInstances":{"73dd27dc-74f2-49de-9de3-202a6eb442ae":["start_date_time"]},"attributes":{"test_input_hidden":"true"}},{"name":"Service Catalog_1.request_item","label":"Trigger - Service Catalog➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","usedInstances":{"cee86955-9464-4448-93b0-96206c3c3517":["requested_item"],"3110d650-9734-47be-acd3-517dca506be2":["request_number_1","number"],"01f4415d-dc57-44e2-a4f4-ef2bb9001a96":["record"],"25da9d26-6140-47d5-8cdd-1f9a899ab971":["opened_by"],"31729a96-14ea-47ba-af71-9da4c14af292":["record"],"040c2524-34f3-4618-8969-cf78fdddb1f9":["request","record"],"b1f9bafa-c9f0-4cd9-a1cf-3e4cf5923074":["record"]},"attributes":{"default_search_field":"number"}},{"name":"{{static.574bfd24c37fba9030ad10477d013175}}","label":"Workspace Agents Group","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"01f4415d-dc57-44e2-a4f4-ef2bb9001a96":["approval_conditions"]}},{"name":"Service Catalog_1.request_item.requested_for","label":"Trigger - Service Catalog➛Requested Item Record➛Requested for","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"requested_for","usedInstances":{"3110d650-9734-47be-acd3-517dca506be2":["reserved_for"],"73dd27dc-74f2-49de-9de3-202a6eb442ae":["reserved_for"],"9832d18e-43b1-47be-99a9-c69ceffb43fc":["reserved_for"],"b1f9bafa-c9f0-4cd9-a1cf-3e4cf5923074":[null]}},{"name":"cee86955-9464-4448-93b0-96206c3c3517.start_date_time","label":"1 - Get Catalog Variables➛start_date_time","reference":"","reference_display":"start_date_time","type":"glide_date_time","base_type":"glide_date_time","usedInstances":{"3110d650-9734-47be-acd3-517dca506be2":["start_date_time"],"73dd27dc-74f2-49de-9de3-202a6eb442ae":["start_date_time"],"b1f9bafa-c9f0-4cd9-a1cf-3e4cf5923074":[null],"381e5d0f-ef98-41b0-bceb-ffb3431fbe19":["start_date_time"]},"attributes":{"catalogType":"10","catalogTypeLabel":"Date/Time"}},{"name":"Service Catalog_1.table_name","label":"Trigger - Service Catalog➛Table Name","type":"table_name","base_type":"table_name","usedInstances":{},"attributes":{"test_input_hidden":"true"}},{"name":"Service Catalog_1.request_item.opened_by","label":"Trigger - Service Catalog➛Requested Item Record➛Opened by","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"opened_by","choices":[{"order":0.0}],"usedInstances":{"25da9d26-6140-47d5-8cdd-1f9a899ab971":["opened_by"]}},{"name":"cee86955-9464-4448-93b0-96206c3c3517.location","label":"1 - Get Catalog Variables➛location","reference":"cmn_location","reference_display":"Location","type":"reference","base_type":"reference","usedInstances":{"3110d650-9734-47be-acd3-517dca506be2":["location"]},"attributes":{"catalogType":"8","catalogTypeLabel":"Reference"}},{"name":"040c2524-34f3-4618-8969-cf78fdddb1f9.record.request","label":"6 - Update Record➛Requested Item Record➛Request","reference":"sc_request","reference_display":"Request","type":"reference","base_type":"reference","parent_table_name":"sc_req_item","column_name":"request","choices":[{"order":0.0}],"usedInstances":{}},{"name":"cee86955-9464-4448-93b0-96206c3c3517.reserved_for.name","label":"1 - Get Catalog Variables➛reserved_for➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name","usedInstances":{"b1f9bafa-c9f0-4cd9-a1cf-3e4cf5923074":[null]}},{"name":"Service Catalog_1.request_item.requested_for.name","label":"Trigger - Service Catalog➛Requested Item Record➛Requested for➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name","usedInstances":{"b1f9bafa-c9f0-4cd9-a1cf-3e4cf5923074":[null]}},{"name":"3110d650-9734-47be-acd3-517dca506be2.record","label":"4 - Create Record➛Reservation Tracker Record","reference":"x_1831972_worksp_0_reservationtracker","reference_display":"Reservation Tracker","type":"reference","base_type":"reference","usedInstances":{"381e5d0f-ef98-41b0-bceb-ffb3431fbe19":["tracker_record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master>true</master>
+        <name>Workspace Reservation</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Workspace Reservation">110128e1c3bf72d030ad10477d01313e</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 00:04:40</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1298c5e1c3f3b2d030ad10477d0131d7</sys_id>
+        <sys_mod_count>16</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-14 04:49:12</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=1298c5e1c3f3b2d030ad10477d0131d7"/>
+    <sys_variable_value action="delete_multiple" query="document_key=1298c5e1c3f3b2d030ad10477d0131d7"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=1298c5e1c3f3b2d030ad10477d0131d7"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=1298c5e1c3f3b2d030ad10477d0131d7^sys_idNOT IN1298c5e1c3f3b2d030ad10477d0131e5"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>1298c5e1c3f3b2d030ad10477d0131d7</id>
+        <name>Workspace Reservation</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 00:04:40</sys_created_on>
+        <sys_id>1298c5e1c3f3b2d030ad10477d0131e5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-23 00:04:40</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=1298c5e1c3f3b2d030ad10477d0131e5"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=1298c5e1c3f3b2d030ad10477d0131d7^sys_idNOT IN969809e1c3f3b2d030ad10477d013105,9698c5e1c3f3b2d030ad10477d0131e7"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Workspace Reservation">1298c5e1c3f3b2d030ad10477d0131d7</model>
+        <model_id>1298c5e1c3f3b2d030ad10477d0131d7</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_1298c5e1c3f3b2d030ad10477d0131d7</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 00:04:41</sys_created_on>
+        <sys_id>969809e1c3f3b2d030ad10477d013105</sys_id>
+        <sys_mod_count>31</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-14 04:49:12</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=969809e1c3f3b2d030ad10477d013105"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Workspace Reservation">1298c5e1c3f3b2d030ad10477d0131d7</model>
+        <model_id>1298c5e1c3f3b2d030ad10477d0131d7</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_1298c5e1c3f3b2d030ad10477d0131d7</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>true</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 00:04:40</sys_created_on>
+        <sys_id>9698c5e1c3f3b2d030ad10477d0131e7</sys_id>
+        <sys_mod_count>65</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-14 04:49:12</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=9698c5e1c3f3b2d030ad10477d0131e7"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=1298c5e1c3f3b2d030ad10477d0131d7"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=1298c5e1c3f3b2d030ad10477d0131d7"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=1298c5e1c3f3b2d030ad10477d0131d7^sys_idNOT IN6a9809e1c3f3b2d030ad10477d013126"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment>submission of workspace reservation</comment>
+        <display_text/>
+        <flow display_value="Workspace Reservation">1298c5e1c3f3b2d030ad10477d0131d7</flow>
+        <generation_source/>
+        <name>Service Catalog</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 00:04:41</sys_created_on>
+        <sys_id>6a9809e1c3f3b2d030ad10477d013126</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-23 00:04:41</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/61TTW/bMAz9K4FOG5CDk6zNktswoECAbgWarpdiMGSJcoTJkifJbr2g/32kPxK3M4YB3ckyRfI9Pj49HJnhGRi2ZbeVnV0Z9zjbWTZn2kbwlpu7pgS8FAenBWC8O1zrENn24cjUPTcVJSjnIfeushKT1PWop6KeGr8vMnYFz6mOznswICJItlXcBMDItzD++6JD0DbvA8/zEWzGxY+/w54zZu8kKF6Z+P6NBL7PWcGt5NH55pzkXXEHRWl4hFPQeQmebRdJMmc1Ud43YSc7VMsLwveVTYlrqkn2up8Lj1IHbNbcnyPioI30YFF5pFByjx0i9T++utIEcZlsErFebtbrZbJaJYm6yJRQQqw/LpLLxcUGG06vfpJYfOWD8WTwFMHKkWB/quOByxtrzoEDGqybquBPQf/C5h8SylOAY4h+4tNv2qsxCEEsQutA8+87r6dM0w+SkK2mer2wbT3l9kEK8kWP9vn/E1y8meCSCHbS3ZRROzQLW9FqeWaoJjShW7gHgSVp9DrPsRCLnKkK+3XKFz37kUurgNuCkhxBKx6ex/7gHm+HdV5p21LqL40T3Jz+eETkrIqk35FxWXOsIEdHjxjPrSvSnxVVtO9kwErbiSghCK/L+ElEXcPp0f4Gx53JPOsEAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=1298c5e1c3f3b2d030ad10477d0131d7^sys_idNOT IN2a9809e1c3f3b2d030ad10477d01311f,2e9809e1c3f3b2d030ad10477d013124,30751e61c37fb2d030ad10477d013148,41751e61c37fb2d030ad10477d01314e,56845b20c3d0031030ad10477d0131de,629809e1c3f3b2d030ad10477d013123,85751e61c37fb2d030ad10477d01314a,929809e1c3f3b2d030ad10477d01311c"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Workspace Reservation">1298c5e1c3f3b2d030ad10477d0131d7</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 00:04:41</sys_created_on>
+        <sys_id>2a9809e1c3f3b2d030ad10477d01311f</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-23 01:38:24</sys_updated_on>
+        <ui_id>01f4415d-dc57-44e2-a4f4-ef2bb9001a96</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y0W7iOBT9FZRnyjqEhNC3qqirrnZnJNqdl1JFjn1TPDIJEzudYRH/vjexQzLQMjBDpXbUF4TvvbaPj8/BNncrR3Dn3IFB4Pn4MUw84vZdEkIQhmxEKAuDwB94TtdJ6Rywki4WefZIZZQDVVmKCWwUZQa/cqEWki4/NRE2E5LnkDrnd/ddZ0FzHEVD7pyvtlKHwpA0BomlFxZHZ1LjeBagXi7KhNK5SB9s+287zE0dzHJewup3HfimIeWAeBIqFXSdOU051Vm+3ERwaP4xlU1gJlJtFjyn35T4D+dzA1IWJoBLZJaNTTOyTJlwMqaaIpKC6SLfEJcJBsqQwyGhhdSX7Zgp+LjQAhdZddE0lnXvTBbz9INhxNkM0NqYQiEIWJQrLaHbdSQ3s+zrpEZ5JdKKFJuUGaNy06IaqYsLXeJZOYW43WLZRHZ4BglznDGa4z5hJCo3S1SzIOh570Fio5fI7CuiU+Ih7VFWrrCHO0B7VxgfV+FPNBflcv/BYbBzOd2/qfhSwHWpo6AfByMS8jOekPhsEHr+GWVAziBwffB5wHzXc9ZdRy3VpaRKNUThDkVfinKZhjZLUGQ4LruwXCz0BYJ6BMvFumtdRNykD6NRn8QuIR4hoc9I6EHsDYOhR3n4hEgTAZK3TFQnds3UyhxnqgNQ7ZjqysJ6Dq61VNWMqqLvbVX173wwiZNbKyTkLXkLJ/8Va72MY45Xv6HgBxZge8UGrYPkc1bk6R4HRDOhKmU864RWxXGOOABk7Yi/DMptQ2yD/xk/eO9++P39MAz3SY2RRlI5MBRGywir1Q3kj8h75xKRy+whcns54BGndCQ0zNfrE9y4DsBXW2FSA9wGbMXPM1ZUGyP4lvrHNtO5HjfyJ/vlb0RyiPq9/rv2X6X2mb9PW8mokRIvkCSqoa3+qWOwT53zqZNmKUyd7tQpq6JSW1UYKxDhJlHFVqv12kSKnNoB3Faz6c3pUlWVis2AF9JEv4tElfht/BR+O4CT2m/jAjpjQ8ouTfWbpsZpeBE7B8+NLahG+uNWtA8g/2QH0OAtHT+/+tR5uRdMtLnjo8Pwh+IFniiDvfqDltg2tyyWpVyUK1Ate5qXAqgJfAam1UW6/PNutVIaLcZ6/nAQJ7w/YN4wiekI56HcJYPhkBPXc4f+en2/a6UTjHicFQ+gYnP0oYPUj6ixlmz+f7Cd2nZs/rWwSWvFwakOwzd2FXydXjy97WK295rFGm0ZNhujKRbhpa+68O16ZmKug8A71yZ/nAMOQFU74NbC2kJpNV81n3r3VN223j3ukceOEf+TWn9X+qtR+v3/MkcyVUsWAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2a9809e1c3f3b2d030ad10477d01311f"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2de05916c31332002841b63b12d3aee1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Workspace Reservation">1298c5e1c3f3b2d030ad10477d0131d7</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>db926de8-24a5-4e39-b86b-ec79b4cbbc3d</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 00:04:41</sys_created_on>
+        <sys_id>2e9809e1c3f3b2d030ad10477d013124</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-03 00:08:03</sys_updated_on>
+        <ui_id>3110d650-9734-47be-acd3-517dca506be2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Wy27bMBD8FYNn25As+XkrUqSXvtAG6SFuCIpc2UQoUSUpJ67hf++SkmwnTdG66KVAfDJXs8PZ1Q6pmx2RgizIREA0n8cTnsRJMoqi0SyNs0mSxSORMIgz0iclKwCRG6ZqsLgOfzCw23GA2WQ+Hg/m6SQdpGk6G8yTLBrMJ6MIGXkyjqdDCwq4o/fa3NmKcRge/lHPvN/fGviGzI6WdZGBofGyjqJE3B5wzfovt0N+65hxVDAH1MniTLrHucgGpfhLrkeZyKQ0Z07q8iySLqmpy7UK4lu71l4oWG5kdTZrVZtKW6A6pxtppUN2JoT0PEzRUjuwZ/GdJHNdFFA6G160BbMJ8qkXX7ekH7EzslxRvgZ+R2V5y6yVq9Kn0ZXRddXuvSRC2kqx7ZIsluRL94p7r1Z+g96bACX9ZTOiATSeplkuRilPpnnG5lESMRFH6XQqojiJp+MAt1tLpfhDfFcGCJprc1ZXThP3e7RSW871i6NeHPXiqH/hKL6WShgoyeLma59UzKAhHBiy2D159Ke3n2IZKIReSlDCPnMdum3l1w4K7COOYnM9NvG3bfJV+7B33T7URnhRcZ/Ag8N3BagmZ8pCnxSsxJHWZksWztQYMMDEh1JtD4i1LB2SEo99sPI7bh9PovDz6BywSA4N4rCk7Ytuwvlr5thn5OeuNi2Ur7XkWFJoj4Cc1cpdnMYawIfghSbFsUx12VrVRfm+aQ45EHRHG0ZqdIOAylfr9TfF5Z/X+v5TJ/JSlqEvbaHemeqwYs4ZmdXOy9kRPJTCNBesqvykV0ZvZEhGKcVwpXAxzJW+9w7G0R8y7nUPsbdseInx1yF8zYz0RbxDGkze9/3oXii0y7EU7CH9VnslTWFtCTR0IbQgnLshOZwVr3CrDRyEN0EUvd/3u8+uGKLxLwcP0uOcnfAfP70eaDxL4vl01J7KNKInJ4EzjN9hMT/dL5+OmN7VAXSmZX6vvLPMVZiO5yvpXPM09vY0t/e+edC6JfpXbpn9Tz5py/jvjfILe+y//gAhNHu9iwwAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2e9809e1c3f3b2d030ad10477d013124"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value=" Discord Rejection Notification ">89be8ae1c33fb2d030ad10477d013124</action_type>
+        <action_type_parent display_value=" Discord Rejection Notification ">ba09cee5c3fbb2d030ad10477d0131d6</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>89be8ae1c33fb2d030ad10477d013124</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Workspace Reservation">1298c5e1c3f3b2d030ad10477d0131d7</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>f5308f2c-618c-44d7-b565-538f5ffa964e</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 05:40:27</sys_created_on>
+        <sys_id>30751e61c37fb2d030ad10477d013148</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-30 23:03:16</sys_updated_on>
+        <ui_id>9832d18e-43b1-47be-99a9-c69ceffb43fc</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9WTW28TMRCF/0rl591ob8nu5g21qoQEVKIUHqrKGtuziYX3UtubNkT573gvSValQJEKEo8+HttnvvG53REpyJLkgmEGGPI4LlgkgjgAEQZJmoogjMOIEY9UUKKr1GhQb1DQotZO3YBqO3m3u3ay5Hh2DhZUvaLhTON9i8ZSabE8LIaD+707KqRpFGw/jzc4ha+lEhorsry980gD2j1pUZPl7snWSz0rYKgmps8G08+3YrfNoBboHuI4Su/GOz5O9FqLzlboEXy0WAl0fgpQBj1SQiXA1np7VDSCuKrUSVjLyg4Nl/Bo5Df3ahx5k4eXxGwNbZ07MpHpCMxt3wxbxYVjfW11y22rjwxrNwUzcBJYQKvs+VQbCq4aK+tqOGKBqSeP8lq1ZfVh4ESOF01m5QqpwKZrvutmbK24XtcPR1KXsuo5jZuq5qAmpQiary8lqm6a/Uw8AtZqyVrbud2RVn76cSiD+NxYUGHp3NASmkZWK9roeiN7B66hcrZSbjErVP3gnBu5qmbAOwozNzCYXTr9opc/g5Ydkvfump5GK28q6b7v284oy2NkDHI/SsPMT5DlfpYWkZ9n83mapizPA0H2XkfzXIExJ4iuCXrfdggGpCM8OsyhO8K1bOwbZ2qDI6e9d0jo/Fe/PU5O3/qh1l9NAz2RUzw5YrbI53M/TxaJnyRJ5ucxC/x8EQULHvN4HqYz4whyS483vE5Of+/8kNOp9We6+fOERn8toY80zOIwT6ORFg1O2Gjdp8v8JL1fDnVnV8e6V47yC939+5ifXPw3gRciYDzFxM+yFP2kwMiHIAQ/58CjVKQLxuJXDPzdd66wyc+UBwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=30751e61c37fb2d030ad10477d013148"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Workspace Reservation">1298c5e1c3f3b2d030ad10477d0131d7</flow>
+        <generation_source/>
+        <order>10</order>
+        <parent_ui_id>f5308f2c-618c-44d7-b565-538f5ffa964e</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 05:40:27</sys_created_on>
+        <sys_id>41751e61c37fb2d030ad10477d01314e</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-04 17:19:33</sys_updated_on>
+        <ui_id>b1f9bafa-c9f0-4cd9-a1cf-3e4cf5923074</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=41751e61c37fb2d030ad10477d01314e"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value=" Create Send Discord Approval Notification ">1a0ea46dc3ff72d030ad10477d013185</action_type>
+        <action_type_parent display_value=" Create Send Discord Approval Notification ">f47ba8e5c3ff72d030ad10477d013190</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>1a0ea46dc3ff72d030ad10477d013185</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Workspace Reservation">1298c5e1c3f3b2d030ad10477d0131d7</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>db926de8-24a5-4e39-b86b-ec79b4cbbc3d</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-14 04:13:32</sys_created_on>
+        <sys_id>56845b20c3d0031030ad10477d0131de</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-14 04:13:32</sys_updated_on>
+        <ui_id>381e5d0f-ef98-41b0-bceb-ffb3431fbe19</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9WW227bMAyGXyXwdZzJZ7t3w4YCA7YVWLvtohgMSqJbYYrtyXIPC/ruo2PXcQ8Z0iENsMtQFPXzpz4r5ytHSefIkT5DCGMpgqJIfMkCBtJjYZJI5gVeKp25U8ISKdNgg+YKZV5UhqJXoNsuvFoJxDTOosjNwjh0wzBM3SzgzM1in8UiEEHkJYvp7rs72i9VU2u4/TaUoYi4VFoaLJ2j8x9zpwZD51o0ztHq0dKuwjVw1JT6ZTh71it/vh97W/fRAukggUPo41hjE6+M7GR5cwdvLJYSSU8BusG5s4RSgq3M7RgxCPKk1JvApSpt3/ASbhr1m04N/Pnk4COnuW3yltQ5k3A+GEbLX/ul4j1YOLWmFbY1o4eVEtj0PkksoNX23TTWJ5zUVlVlv8UC148OFZVul+Xn3idnLDSZFSXmEuuu+a6bobXi9LK6Hp06VuXap2FRVwL0JBXBiMtjhbqb5nomcwesNYq3tlO7clp19nQoffC5saDGJanJl1DXqrzIa1NdqbUCami5uND0Y1Ho6pqUN+qiXIDoXFjQwGBxTPH36/A3MKqz5BOVWbvRqq+l+tXih05owD3p+8xzBfd8N5QQu1xg6kZJ7IdpEhVpFDl3887NdxqaZmMiNZH/ajsLeksH8/J+Dt0WYVRt35KoKxx8upsPmEZ/ve1ZvLnW15X52dSwduSFjDbkoLD5WGEvnO6g/J7T7xPpz3TzckL9VyP0JvdSUp/4g1s529iWV2u6mi30jl3OTsa8PaO8o7rDY75R8d8AnwgW+qIAt4gZkSMDcMELMvrpiTAufIoErwB8Bn/Dhk+AbywYm1NPmFu1/BfsHxbYC/U7yL+n/rQ7fkYA4Oys17+1seELsB7sk4X7G9JVejNUGr4Dwd6+AyF7+B3Ywvj+kT4MrltwfGr4Qyinlh8EytiPE5YkiZsCXemQGHR5mEiXRxhEzOOCx+IVoOT0xkuOQgQZY4H36FazaHN3rQHxE01uUNAdfMBk4HlMxhFBmATEZMLRBUENEIpSQMRijv6i37cXFHcQfY/iWa96Nqre1s3Ln+LwkE9x/9ceuns1SN/C6ZdN4uxszHz91/hZgYd/joWuqGJZdbz/D29xFPkoCl4Q8TF3wywj4gUrXCjSFEQsJU/YHrH/8Qcic3kPJQ8AAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=56845b20c3d0031030ad10477d0131de"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Workspace Reservation">1298c5e1c3f3b2d030ad10477d0131d7</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>db926de8-24a5-4e39-b86b-ec79b4cbbc3d</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 00:04:41</sys_created_on>
+        <sys_id>629809e1c3f3b2d030ad10477d013123</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-03 00:08:03</sys_updated_on>
+        <ui_id>040c2524-34f3-4618-8969-cf78fdddb1f9</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTWvjMBD9K0FnE+w4DW1uS0Kg0G0hKbl0i5GlcSKQPyrJabMh/33HkpyYNFtS6GEL65P15sNvRu/hpx0RnIxJOOBhdBONWBzF8SAMB9fDKB3FaTTgMQUAEpCC5oCZGypr0Hi2LwhoQw38qsMw5jHCXOhK0u3yfJStheQKCjJ+eg5IRRU2NaDIeHcSupSVpClITJ0JkFyfoWm2VXM2kCMtA4mj7fA7X/zog72lD5aKN6SiMAwIvBkoOCCfjEoNAclpwakp1ZaMjaoRUED5QyG3h4y1KAy2JU3umxa/kUA0Cu3TZGeAYzJwGYdj4jfn4GxKDV1gf2Zq5VPZuhQMh7IL4pDRWppJF3MJD5URZeFKDE1lW13KOi/u3XrIoUF7UYjUGklA1Uzb8HfDZYt1+TpvSc5EYTfjB5Ulo/JwosYokdamobMjICHHPklOq0oUq6RS5UbYYqSS91cSD/1Mlq/4TS1WRZ+yhncfd0v7M8SnFl5SJZohfmIbLN4HRG/1RFKtj6PgDpOXumHiBvMjJHYLdgWJlUVTzJSozA/81AY88X3gTTCED+UWHdWlgKFEOibY7RagNrj83gTpy3KVRH0FLyhBkwjU3n7/3hqftsMF/Fo7zFuCp4S9HXjJans7gp94Yeojvdtp1whf5YPhfwf8ww5Irz5SGLs5CqrTs/MrYAmK3gr+vdznzg7Ae7cu/jnxX0CtFf+jvfLzVNvfwSl2163t3buAV//Vl6n/+jup34/x7eX/N9E//wG9gtYH/QgAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=629809e1c3f3b2d030ad10477d013123"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Workspace Reservation">1298c5e1c3f3b2d030ad10477d0131d7</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id>f5308f2c-618c-44d7-b565-538f5ffa964e</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 05:40:27</sys_created_on>
+        <sys_id>85751e61c37fb2d030ad10477d01314a</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-23 06:23:41</sys_updated_on>
+        <ui_id>31729a96-14ea-47ba-af71-9da4c14af292</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTWvjMBT8K0FnY+w4DW1uS0Kg0G0hKbl0i5Gl50Qgy64kp82G/Pd9tmXHTbslhR62sL69L2neeMZ+2BPByYSMgAfhVThmURhFwyAYXo7CZBwl4ZBHFCAkHlE0A+zUwHLNMd5SWVaJ/X4JeisYDKbUUpmv49DX8FSCsbGwkB0O2MyFKSTdrdwMZthGSK5BkcnDo0cKqvF4C5pM9ielc/FJmoDE1kUL8BSw3RVVzHNWZqAQXJu8cZMzVxlcz7CCQxWcMPAIvFhQHBBISqUBj2RUcWpzvSMTq0tMaKD8Tsld17ERyjaLZvTFiN948yio+lLAzZgjoQtjR1CTTmfI5BJPZrbUHV85cmwaTjiktJR22s81DXeFFblqRixNZDudyzJTtw0jpDug9z5KgyCgqPaskDdrpctN/rxoQc6FqilxK8qcUdlF1FotktJWcPYEJNQcZ7QohFrHhc63oh5GKJm/lhj4qcyf8U4j1sqnrMLtI6vUn2N+VqdXVItqiZ94DA4fPGJ2ZiqpMcdVkMP4qayQNIu5FeKahZqCuFZCNcy0KOwPvGoLDvjBcw4Ihh8qDI6CqoVveg4wllr4VQZBxEdvtX5S/Zzuz0DV6n4uQHLzDkyne7QiwrIQN7BfS//eFQcrV+zU/2XyD8dB/fw3wb9rguTiI7mxq6O6emf2jMBi/PLXX/23Plg0/wTgg+um/jknnAGtdcJ9/crfh9qa4TR3058d3DYFZ4KLL/PA5XdSv1vj28v/b6J//AMrFjbY/QgAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=85751e61c37fb2d030ad10477d01314a"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Get Catalog Variables">330ba3abc31013002841b63b12d3aee8</action_type>
+        <action_type_parent display_value="Get Catalog Variables">22f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment>Getting  variables from catalog item</comment>
+        <compiled_snapshot>330ba3abc31013002841b63b12d3aee8</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Workspace Reservation">1298c5e1c3f3b2d030ad10477d0131d7</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 00:04:41</sys_created_on>
+        <sys_id>929809e1c3f3b2d030ad10477d01311c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-23 00:04:41</sys_updated_on>
+        <ui_id>cee86955-9464-4448-93b0-96206c3c3517</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1W227bOBD9FUPPhkFJcWT7rU0RYIHdDRAvug9FQVDkKCZCkQpJOc0G+fcdSpTt2M4NaAq06Fs8F86cmTlH+XKfSJEskqIkJctZyfOUpDkh2ewkLU/zMs1EzqAqknGiWQ0YyZlnylzRNbOSlQocutZMtcE3Yyen1UzgK1mZZ3OSEyZSclIUAh9NT7KF9FBT03hpNNVwO045lCURBc9PjyQU7CBhnpN5Qab58YTyMGGaYix/qsI8PUgAmJYFFnmiwmHCFMeW86cSCD9IyGGWEhEwsCMJudhPwAEL6RrF7j7/nvP7zpmvpBIWdLL48nWcNMzizXuwyeJ+z/Va0ihWgsLQs541o887rHmGUP6uCS6nWrcqW34NPhr/jO8tg2f0cXAZK0KX2TiBbx60AGyvYsrBOKmZFswbe7exWGDiQqutYSW1xzeTEPzNyf+wdJoRQkJoBYiZQ+/e/KTxIHtz9QkhLL1tuW9tDOUrIzli6aYloGKt8me7tj7gopt+n+ID+phtVFvrv/sBJZsHhvtHS+uwCWgC1tB8RFItV+b2cujyXOpuLNGpDGdq84t5b2XZ+tAPiqCjlUIT6O0e8Cagm2TSpWBRUFBjOVqzppH6ijbWrGVXAjuuJ1cKf0wqZW6xNSev9ITxAG+CC2CTc7R/6szDEfyFz2ByWIAAalvtZQ20E1MqNV6mW0s8y0WCow3lpeaqxcgaRyEtVtm0Ct5tw8JodpoAS29tX2kT0ljMsWugDiFx34GMLmdaiwselrHPkQeMuHNnijm3XQ/eBb1pw3D7ZcW10H6zIYVb2fgPOI01xA08jOOnp3yeRemWKdgKHp0HOlAmNLfz+ZlmOSlmouI5FIeEF/NDIf3X2GvXMA6jy24gLODEv29acP7NevAKJIMe/BOhjAZh+AOhuBFydSMRo2XY6ovgo1RsmfpYKC537FEl0udVItzB60Qizx4rhPMUb+NRg47iw5s7pa6HdExHXh7ETykz1RKY5atzCSqcSLfMffF5L1lBUbNQGx/ZTHd3NbAdgeBWQotb46vk6B2EoHqOPsC2XLA9QUHsK8D9/RJZjAsfeEXTSQzuQh8eDjXg7TR/uc+B5su2rCV+VcSOpjyF4e1EJu9GZI63cjM0doytl0P3HV9/EXJyZfBFbXz3P9iP4ajB1VBhTdNE5N+ZXF//B7lGV8riDQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=929809e1c3f3b2d030ad10477d01311c"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=1298c5e1c3f3b2d030ad10477d0131d7"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=1298c5e1c3f3b2d030ad10477d0131d7^sys_idNOT IN5a9809e1c3f3b2d030ad10477d013117,5e9809e1c3f3b2d030ad10477d013119"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">2b44e869c3bf72d030ad10477d01310a</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Workspace Reservation">1298c5e1c3f3b2d030ad10477d0131d7</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 00:04:41</sys_created_on>
+        <sys_id>5a9809e1c3f3b2d030ad10477d013117</sys_id>
+        <sys_mod_count>34</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-14 04:49:12</sys_updated_on>
+        <ui_id>db926de8-24a5-4e39-b86b-ec79b4cbbc3d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXU/bMBT9K5Wf28r5amnfEAipEhsSIF42FN34o7Xm2CF2gKzqf991kraIsQ80HvdWH997fc6xT7MltvFV492tPXVOrQ1ZfrkfE2UChr+3RGr7dGnXiq2M82CYuGndipMliZM0FSezBUsKOY85TSjwiKbzOadREtGCjImBUmAls4Yrr6xB6BF0E7DtlkYyTaOMTzjL5hOcFU8glelEyLgoFpRGsJhNoapqiz05nu3Fbve1oTThPSo4zuPKVRrauw8eyzZK81oMdlRQoxIvarLcvtpSwYoFZDKLaMaSeJbElMYnaVTMkiKKeQIineFADYXQWHr2wos37PFtFSDna2XWw/pyaL3Zg7bmgUpMx0Q8e2E4Ul5K0E6MSQmGg7d1S5a+bhCoBfAro9tDxUYZj9NIqH126rsIkygNlVKgLib63cMyHzzuYXkOHpBKw3xTD6VsYxUTrneECwmN9mcvsb7gqupUdi0eCr3vtropzefeDHIYsL9SRBqHJEQVlAbugxB5s7FP13uWF8p0rgyb2jLQhxV49K5ofOCzJUKLEgflJV44OpqHW1ddM3Ipp2uNi2l493hoyMQUWCA+RWNheoH4eQffQa2Cik84BpvxLbjcsVpVe23d4WQ3Jq51ZxqcO2pEc/OHJjDsFQ/a8t6e0NINOsWDH8UgYzf+2DTmHXCM5LV4aITzgo9WXpSj0yENo59T9pvK9wVHUpDRgkVvBweSt4Iz6vPwaz3vyVD0hwwNyF+FKMv+Z+ifMxRoFuAUy7tvEI4Lf2MfGKL78OD7Qw9mM+WQ223AVvsvX9ho8UWFqB2hJ1t/C6qO2O4HiR0JEUMHAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">cbe4a0e9c3bf72d030ad10477d0131d3</block>
+        <comment/>
+        <connected_to>db926de8-24a5-4e39-b86b-ec79b4cbbc3d</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Workspace Reservation">1298c5e1c3f3b2d030ad10477d0131d7</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 00:04:41</sys_created_on>
+        <sys_id>5e9809e1c3f3b2d030ad10477d013119</sys_id>
+        <sys_mod_count>34</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-14 04:49:12</sys_updated_on>
+        <ui_id>f5308f2c-618c-44d7-b565-538f5ffa964e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=1298c5e1c3f3b2d030ad10477d0131d7^sys_idNOT IN05751e61c37fb2d030ad10477d013196,0f57aeadc38c035030ad10477d0131de,4357aeadc38c035030ad10477d0131df,45751e61c37fb2d030ad10477d013195,89751e61c37fb2d030ad10477d013195,c757aeadc38c035030ad10477d0131de,cd751e61c37fb2d030ad10477d013195"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>1298c5e1c3f3b2d030ad10477d0131d7</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{cee86955-9464-4448-93b0-96206c3c3517.start_date_time}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 05:40:28</sys_created_on>
+        <sys_id>05751e61c37fb2d030ad10477d013196</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-23 05:40:28</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>bfaf4c7a-784b-49d5-aad8-fd24040cc2c6</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>1298c5e1c3f3b2d030ad10477d0131d7</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Service Catalog_1.request_item.requested_for.name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-04 17:14:23</sys_created_on>
+        <sys_id>0f57aeadc38c035030ad10477d0131de</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-04 17:14:23</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>f38b33a2-caf6-42f4-b608-d3a52a53f2a0</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>1298c5e1c3f3b2d030ad10477d0131d7</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{cee86955-9464-4448-93b0-96206c3c3517.select_workspace.workspace_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-04 17:14:23</sys_created_on>
+        <sys_id>4357aeadc38c035030ad10477d0131df</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-04 17:14:23</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>2387eaad-d361-4bda-8d0c-2625423b0e7f</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>1298c5e1c3f3b2d030ad10477d0131d7</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{cee86955-9464-4448-93b0-96206c3c3517.select_workspace}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 05:40:28</sys_created_on>
+        <sys_id>45751e61c37fb2d030ad10477d013195</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-23 05:40:28</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>575ae92e-7b20-402c-8cb4-afcb117f693d</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>1298c5e1c3f3b2d030ad10477d0131d7</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Service Catalog_1.request_item.requested_for}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 05:40:28</sys_created_on>
+        <sys_id>89751e61c37fb2d030ad10477d013195</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-23 05:40:28</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>079c3570-f713-4519-9105-c578b2022c70</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>1298c5e1c3f3b2d030ad10477d0131d7</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{cee86955-9464-4448-93b0-96206c3c3517.reserved_for.name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-04 17:14:23</sys_created_on>
+        <sys_id>c757aeadc38c035030ad10477d0131de</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-04 17:14:23</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>7ede7aa3-949b-49f7-a50f-f039d4eda86a</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>1298c5e1c3f3b2d030ad10477d0131d7</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{cee86955-9464-4448-93b0-96206c3c3517.start_date_time}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 05:40:28</sys_created_on>
+        <sys_id>cd751e61c37fb2d030ad10477d013195</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-23 05:40:28</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>5fcbac7a-bef4-49fb-a8ae-0a775e90591b</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=1298c5e1c3f3b2d030ad10477d0131d7"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_1298c5e1c3f3b2d030ad10477d0131d7</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 00:04:41</sys_created_on>
+        <sys_id>169809e1c3f3b2d030ad10477d01310c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Workspace Reservation Management" source="x_1831972_worksp_0">6d95df9bc35bb21030ad10477d013112</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-23 00:04:41</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_1298c5e1c3f3b2d030ad10477d0131d7</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 00:04:41</sys_created_on>
+        <sys_id>9a9809e1c3f3b2d030ad10477d013101</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Workspace Reservation Management" source="x_1831972_worksp_0">6d95df9bc35bb21030ad10477d013112</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-23 00:04:41</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_1298c5e1c3f3b2d030ad10477d0131d7"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_1298c5e1c3f3b2d030ad10477d0131d7"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>110128e1c3bf72d030ad10477d01313e</sys_id>
+        <latest_snapshot>1298c5e1c3f3b2d030ad10477d0131d7</latest_snapshot>
+        <compiler_build>glide-zurich-07-01-2025__patch6-01-16-2026_02-02-2026_1554.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=110128e1c3bf72d030ad10477d01313e^sys_idNOT INaa9809e1c3f3b2d030ad10477d01315a"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"aa9809e1c3f3b2d030ad10477d01315a","name":"plan","plan_signature":null}}</plan>
+        <plan_id>110128e1c3bf72d030ad10477d01313e</plan_id>
+        <snapshot>36ae9ba4c314031030ad10477d013160</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 00:04:42</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>aa9809e1c3f3b2d030ad10477d01315a</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-14 04:49:13</sys_updated_on>
+        <trigger display_value="">2a9809e1c3f3b2d030ad10477d013159</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=110128e1c3bf72d030ad10477d01313e"/>
+</record_update>

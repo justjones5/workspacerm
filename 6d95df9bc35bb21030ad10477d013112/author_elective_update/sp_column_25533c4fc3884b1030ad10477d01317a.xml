@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_column">
+    <sp_column action="DELETE">
+        <class_name/>
+        <order>1</order>
+        <semantic_tag/>
+        <size>12</size>
+        <size_lg/>
+        <size_sm/>
+        <size_xs/>
+        <sp_row display_value="2">65533c4fc3884b1030ad10477d013176</sp_row>
+        <sys_class_name>sp_column</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-09 00:38:21</sys_created_on>
+        <sys_id>25533c4fc3884b1030ad10477d01317a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>1</sys_name>
+        <sys_package display_value="Workspace Reservation Management" source="x_1831972_worksp_0">6d95df9bc35bb21030ad10477d013112</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_update_name>sp_column_25533c4fc3884b1030ad10477d01317a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-09 00:38:21</sys_updated_on>
+    </sp_column>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</application>
+        <file_path/>
+        <instance_id>c063a3d0ff95a258c80bf8e4fc4fd944</instance_id>
+        <instance_name>dev339750</instance_name>
+        <name>sp_column_25533c4fc3884b1030ad10477d01317a</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_column"><sp_column action="INSERT_OR_UPDATE"><class_name/><order>1</order><semantic_tag/><size>12</size><size_lg/><size_sm/><size_xs/><sp_row display_value="2">65533c4fc3884b1030ad10477d013176</sp_row><sys_class_name>sp_column</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-09 00:38:21</sys_created_on><sys_id>25533c4fc3884b1030ad10477d01317a</sys_id><sys_mod_count>0</sys_mod_count><sys_name>1</sys_name><sys_package display_value="Workspace Reservation Management" source="x_1831972_worksp_0">6d95df9bc35bb21030ad10477d013112</sys_package><sys_policy/><sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope><sys_update_name>sp_column_25533c4fc3884b1030ad10477d01317a</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-09 00:38:21</sys_updated_on></sp_column></record_update>]]></payload>
+        <payload_hash>-538232625</payload_hash>
+        <record_name>1</record_name>
+        <reverted_from/>
+        <source>73cdc6b7c37fb21030ad10477d013119</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-09 00:38:21</sys_created_on>
+        <sys_id>2d533c4fc3884b1030ad10477d013189</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19d6facfe8f0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-09 00:38:21</sys_updated_on>
+        <type>Column</type>
+        <update_guid>e9533c4f99884b105739f3a136ef4888</update_guid>
+        <update_guid_history>e9533c4f99884b105739f3a136ef4888:-538232625</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="1">a7d3bc8fc3884b1030ad10477d01314f</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-09 00:40:41</sys_created_on>
+        <sys_db_object display_value="" name="sp_column">sp_column</sys_db_object>
+        <sys_id>2d797cad34a54ef0ab346e2a0e0f5190</sys_id>
+        <sys_metadata>25533c4fc3884b1030ad10477d01317a</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>1</sys_name>
+        <sys_package display_value="Workspace Reservation Management" source="x_1831972_worksp_0">6d95df9bc35bb21030ad10477d013112</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_scope_delete display_value="">56cfc60d921240ccb7f0c4f57bccade4</sys_scope_delete>
+        <sys_update_name>sp_column_25533c4fc3884b1030ad10477d01317a</sys_update_name>
+        <sys_update_version display_value="sp_column_25533c4fc3884b1030ad10477d01317a">2d533c4fc3884b1030ad10477d013189</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-09 00:40:41</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

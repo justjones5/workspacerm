@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="DELETE">
+        <active>true</active>
+        <application display_value=" Workspace Reservation Management ">6d566c3bc393761030ad10477d013107</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>All</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_1831972_worksp_0_workplace_maintenance</name>
+        <order/>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles>x_1831972_worksp_0.wrm_agent</roles>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-11 01:40:21</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>000bab25c327365030ad10477d01316b</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>All</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Workspace Reservation Management" source="x_1831972_worksp_0">6d95df9bc35bb21030ad10477d013112</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_update_name>sys_app_module_000bab25c327365030ad10477d01316b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-16 22:34:27</sys_updated_on>
+        <timeline_page/>
+        <title>All</title>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</application>
+        <file_path/>
+        <instance_id>c063a3d0ff95a258c80bf8e4fc4fd944</instance_id>
+        <instance_name>dev339750</instance_name>
+        <name>sys_app_module_000bab25c327365030ad10477d01316b</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value=" Workspace Reservation Management ">6d566c3bc393761030ad10477d013107</application><assessment/><device_type/><filter/><hint/><homepage/><image/><link_type>LIST</link_type><map_page/><mobile_title>All</mobile_title><mobile_view_name>Mobile</mobile_view_name><name>x_1831972_worksp_0_workplace_maintenance</name><order/><override_menu_roles>false</override_menu_roles><query/><report/><require_confirmation>true</require_confirmation><roles>x_1831972_worksp_0.wrm_agent</roles><sys_class_name>sys_app_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-11 01:40:21</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>000bab25c327365030ad10477d01316b</sys_id><sys_mod_count>3</sys_mod_count><sys_name>All</sys_name><sys_overrides/><sys_package display_value="Workspace Reservation Management" source="x_1831972_worksp_0">6d95df9bc35bb21030ad10477d013112</sys_package><sys_policy/><sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope><sys_update_name>sys_app_module_000bab25c327365030ad10477d01316b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-16 22:34:27</sys_updated_on><timeline_page/><title>All</title><uncancelable>false</uncancelable><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+        <payload_hash>1683317103</payload_hash>
+        <record_name>All</record_name>
+        <reverted_from/>
+        <source>f374e077c393761030ad10477d0131e1</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-16 22:34:27</sys_created_on>
+        <sys_id>0e6af9a3c323f29030ad10477d013133</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19cf8c94a6d0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-16 22:34:27</sys_updated_on>
+        <type>Module</type>
+        <update_guid>ca6af9a3e823f2901523534a59999132</update_guid>
+        <update_guid_history>ca6af9a3e823f2901523534a59999132:1683317103,bac258864a2bb650b3ca98e7d5fa8153:-1231148504,69fab325eba73650af5875550cc80ae2:1395319538,766b2765bc2736508529e5fcbddac1b3:-1167109117</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="All">ebc2c767c36bf29030ad10477d0131d6</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-17 03:50:46</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_module">sys_app_module</sys_db_object>
+        <sys_id>cf59a2307b394090888e1098c1c72290</sys_id>
+        <sys_metadata>000bab25c327365030ad10477d01316b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>All</sys_name>
+        <sys_package display_value="Workspace Reservation Management" source="x_1831972_worksp_0">6d95df9bc35bb21030ad10477d013112</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_scope_delete display_value="">56cfc60d921240ccb7f0c4f57bccade4</sys_scope_delete>
+        <sys_update_name>sys_app_module_000bab25c327365030ad10477d01316b</sys_update_name>
+        <sys_update_version display_value="sys_app_module_000bab25c327365030ad10477d01316b">0e6af9a3c323f29030ad10477d013133</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-17 03:50:46</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

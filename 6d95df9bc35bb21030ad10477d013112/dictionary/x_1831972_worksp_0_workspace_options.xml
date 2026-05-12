@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="22081713c39bb21030ad10477d013166" label="Workspace Options" max_length="40" name="x_1831972_worksp_0_workspace_options" type="collection">
+        <element label="Max occupancy" max_length="40" name="max_occupancy" type="integer"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label=" Location " max_length="32" name="location" reference="cmn_location" type="reference"/>
+        <element label=" Workspace description " max_length="1000" name="workspace_description" type="string"/>
+        <element choice="3" label="Workspace type" max_length="40" name="workspace_type_with_options" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Meeting Room" sequence="0" value="Meeting Room"/>
+                <element inactive_on_update="false" label="Focus Room" sequence="0" value="Focus Room"/>
+                <element inactive_on_update="false" label="Hot Desk" sequence="0" value="Hot Desk"/>
+                <element inactive_on_update="false" label="Collaboration Space" sequence="0" value="Collaboration Space"/>
+            </choice>
+        </element>
+        <element display="true" label="Workspace Name" max_length="40" name="workspace_name" type="string"/>
+        <element label="Image" max_length="40" name="image" type="user_image"/>
+        <element choice="3" label="Status" max_length="40" name="status" read_only="true" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Under Maintenance" sequence="0" value="Under Maintenance"/>
+                <element inactive_on_update="false" label="Available" sequence="0" value="Available"/>
+                <element inactive_on_update="false" label="Under maintenance"/>
+                <element inactive_on_update="false" label="Decommissioned"/>
+                <element inactive_on_update="false" label="Available"/>
+                <element inactive_on_update="false" label="Unavailable"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="location"/>
+        </index>
+    </element>
+</database>

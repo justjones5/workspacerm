@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_action">
+    <sys_ui_action action="INSERT_OR_UPDATE">
+        <action_name>Create Maintenance Ticket</action_name>
+        <active>true</active>
+        <client>false</client>
+        <client_script_v2><![CDATA[function onClick(g_form) {
+
+}]]></client_script_v2>
+        <comments>Reservation status is Checked-out, State is closed. When clicked: Create a new record in the Workspace Maintenance table. Set fields: Ticket status = Open, Workspace status = In maintenance, Date reported = current date, Reservation = current reservation tracker record, Workspace = current workspace, Issue description = value from Maintenance issue field on reservation, Assignment group = Workspace Maintenance Team.</comments>
+        <condition>current.reservation_status == 'Checked_out' &amp;&amp; current.state &gt; 2 &amp;&amp; gs.hasRole('wrm_agent')</condition>
+        <form_action>true</form_action>
+        <form_button>true</form_button>
+        <form_button_v2>false</form_button_v2>
+        <form_context_menu>false</form_context_menu>
+        <form_link>false</form_link>
+        <form_menu_button_v2>false</form_menu_button_v2>
+        <form_style/>
+        <format_for_configurable_workspace>false</format_for_configurable_workspace>
+        <hint/>
+        <isolate_script>false</isolate_script>
+        <list_action>false</list_action>
+        <list_banner_button>false</list_banner_button>
+        <list_button>false</list_button>
+        <list_choice>false</list_choice>
+        <list_context_menu>false</list_context_menu>
+        <list_link>false</list_link>
+        <list_save_with_form_button>false</list_save_with_form_button>
+        <list_style/>
+        <messages/>
+        <name>Needs Maintenance</name>
+        <onclick/>
+        <order>100</order>
+        <script><![CDATA[var maintenance = new GlideRecord('x_1831972_worksp_workspace_maintenance');
+maintenance.initialize();
+
+// Set fields
+maintenance.ticket_status = 'open';
+maintenance.workspace_status = 'in_maintenance';
+maintenance.date_reported = new GlideDateTime();
+
+// Reference fields
+maintenance.reservation = current.getUniqueValue();
+maintenance.workspace = current.workspace;
+
+// Better fallback for description
+maintenance.issue_description = current.close_notes || current.comments || "Auto-created from reservation";
+
+// Assignment group (safer query)
+var group = new GlideRecord('sys_user_group');
+group.addQuery('name', 'Workspace Maintenance Team');
+group.query();
+
+if (group.next()) {
+    maintenance.assignment_group = group.getUniqueValue();
+} else {
+    gs.addErrorMessage("Assignment group not found: Workspace Maintenance Team");
+}
+
+// Insert record
+var newRecordSysId = maintenance.insert();
+
+// Feedback to user
+if (newRecordSysId) {
+    gs.addInfoMessage("Maintenance record created: " + newRecordSysId);
+} else {
+    gs.addErrorMessage("Failed to create maintenance record");
+}
+
+// Redirect back to current record
+action.setRedirectURL(current);]]></script>
+        <show_insert>false</show_insert>
+        <show_multiple_update>false</show_multiple_update>
+        <show_query>false</show_query>
+        <show_update>true</show_update>
+        <sys_class_name>sys_ui_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-14 20:46:35</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e16e43bac32f7e5030ad10477d0131cd</sys_id>
+        <sys_mod_count>14</sys_mod_count>
+        <sys_name>Needs Maintenance</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Workspace Reservation Management" source="x_1831972_worksp_0">6d95df9bc35bb21030ad10477d013112</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
+        <sys_update_name>sys_ui_action_e16e43bac32f7e5030ad10477d0131cd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-18 01:35:03</sys_updated_on>
+        <table>x_1831972_worksp_0_reservationtracker</table>
+        <ui11_compatible>true</ui11_compatible>
+        <ui16_compatible>false</ui16_compatible>
+    </sys_ui_action>
+</record_update>
