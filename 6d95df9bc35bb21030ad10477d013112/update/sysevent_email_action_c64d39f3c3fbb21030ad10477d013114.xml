@@ -48,7 +48,7 @@
 <p>Thank you.</p>]]></message_html>
         <message_list/>
         <message_text/>
-        <name>Reservation Confirmation</name>
+        <name>Workspace Reservation Confirmation</name>
         <omit_watermark>false</omit_watermark>
         <order>100</order>
         <push_message_only>false</push_message_only>
@@ -67,15 +67,15 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>c64d39f3c3fbb21030ad10477d013114</sys_id>
-        <sys_mod_count>7</sys_mod_count>
-        <sys_name>Reservation Confirmation</sys_name>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name>Workspace Reservation Confirmation</sys_name>
         <sys_overrides/>
         <sys_package display_value="Workspace Reservation Management" source="x_1831972_worksp_0">6d95df9bc35bb21030ad10477d013112</sys_package>
         <sys_policy/>
         <sys_scope display_value="Workspace Reservation Management">6d95df9bc35bb21030ad10477d013112</sys_scope>
         <sys_update_name>sysevent_email_action_c64d39f3c3fbb21030ad10477d013114</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-03-30 04:41:27</sys_updated_on>
+        <sys_updated_on>2026-04-04 21:35:52</sys_updated_on>
         <sys_version>2</sys_version>
         <template display_value="Unsubscribe and Preferences">7ed0481f3b0b2200c869c2c703efc487</template>
         <type>email</type>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="2e33c0f0c3ab3e1030ad10477d013102" extends="task" label="Reservation Tracker" max_length="40" name="x_1831972_worksp_0_reservationtracker" type="collection">
+        <element label="End date/time" max_length="40" name="end_date_time" type="glide_date_time"/>
+        <element label="Workspace " max_length="32" name="workspace" reference="x_1831972_worksp_0_workspace_options" type="reference"/>
+        <element label="Start date/time" max_length="40" name="start_date_time" type="glide_date_time"/>
+        <element label=" Additional notes " max_length="4000" name="additional_notes" type="string"/>
+        <element label="Reserved for" max_length="32" name="reserved_for" reference="sys_user" type="reference"/>
+        <element label="Request number" max_length="32" name="request_number_1" reference="sc_req_item" type="reference"/>
+        <element choice="3" label="Reservation status " max_length="40" name="reservation_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Pending_check_in" sequence="2" value="Pending_check_in"/>
+                <element inactive_on_update="false" label="No_show" sequence="1" value="No_show"/>
+                <element inactive_on_update="false" label="Checked_out" sequence="4" value="Checked_out"/>
+                <element inactive_on_update="false" label="Cancelled" sequence="0" value="Cancelled"/>
+                <element inactive_on_update="false" label="Checked_in" sequence="3" value="Checked_in"/>
+            </choice>
+        </element>
+    </element>
+</database>

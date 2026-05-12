@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="email_client=true,hasWorkflow=true,live_feed=true,all_tables.query_hints=true" audit="true" db_object_id="9d9ef31bc326321030ad10477d01316c" extends="task" label="Incident" max_length="40" name="incident" text_index="true" type="collection">
+        <element attributes="edge_encryption_enabled=true" choice="1" label="test field" max_length="40" name="x_1831972_worksp_0_test_field" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Moving changes" value="1"/>
+            </choice>
+        </element>
+    </element>
+</database>
